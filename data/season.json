@@ -137,10 +137,10 @@
   },
   {
    "resort": "Brighton",
-   "opening_date": "2026-12-04",
-   "opened": false,
+   "opening_date": "2026-11-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Buck Hill",
@@ -711,8 +711,8 @@
   },
   {
    "resort": "The Summit at Snoqualmie",
-   "opening_date": "2026-11-29",
-   "opened": true,
+   "opening_date": "2026-12-26",
+   "opened": false,
    "closing_date": null,
    "as_of": "2026-11-29"
   },
