@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "source": "season calendar",
  "season": [
   {
@@ -102,10 +102,10 @@
   },
   {
    "resort": "Bolton Valley Resort",
-   "opening_date": "2026-11-27",
+   "opening_date": "2026-12-05",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-18"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Boston Mills / Brandywine",
@@ -249,10 +249,10 @@
   },
   {
    "resort": "Granite Peak",
-   "opening_date": "2026-11-28",
+   "opening_date": "2026-11-27",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-20"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Grouse Mountain",
@@ -567,7 +567,7 @@
    "opening_date": "2026-11-27",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Snowbasin",
@@ -637,7 +637,7 @@
    "opening_date": "2026-11-27",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Sugar Mountain Resort",
@@ -711,10 +711,10 @@
   },
   {
    "resort": "The Summit at Snoqualmie",
-   "opening_date": "2026-12-26",
-   "opened": false,
+   "opening_date": "2026-11-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Tremblant",
