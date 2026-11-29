@@ -47,9 +47,9 @@
   {
    "resort": "Aspen Snowmass",
    "opening_date": "2026-11-26",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-28"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Attitash",
@@ -70,7 +70,7 @@
    "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-28"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Beech Mountain Resort",
@@ -200,10 +200,10 @@
   },
   {
    "resort": "Crystal Mountain",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-11-28",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Cypress Mountain",
@@ -228,10 +228,10 @@
   },
   {
    "resort": "Eldora",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-11-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-19"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Fernie Alpine Resort",
@@ -299,9 +299,9 @@
   {
    "resort": "Jackson Hole",
    "opening_date": "2026-11-27",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Jiminy Peak",
@@ -581,7 +581,7 @@
    "opening_date": "2026-11-25",
    "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-28"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Snowriver Mountain Resort",
@@ -592,10 +592,10 @@
   },
   {
    "resort": "Snowshoe",
-   "opening_date": "2026-11-25",
+   "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Solitude",
@@ -607,9 +607,9 @@
   {
    "resort": "Steamboat",
    "opening_date": "2026-11-27",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-20"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Stevens Pass",
@@ -656,9 +656,9 @@
   {
    "resort": "Sugarloaf",
    "opening_date": "2026-11-27",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-20"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Sun Peaks Resort",
@@ -672,14 +672,14 @@
    "opening_date": "2026-11-26",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-28"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Sunday River",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-11-25",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-19"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Tamarack Resort",
@@ -719,9 +719,9 @@
   {
    "resort": "Tremblant",
    "opening_date": "2026-11-26",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-11-29"
   },
   {
    "resort": "Tussey Mountain Ski Area",
