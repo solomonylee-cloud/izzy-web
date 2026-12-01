@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "source": "season calendar",
  "season": [
   {
    "resort": "Afton Alps",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Alpine Valley",
@@ -70,7 +70,7 @@
    "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Beech Mountain Resort",
@@ -147,7 +147,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Buttermilk",
@@ -182,7 +182,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Crested Butte",
@@ -242,10 +242,10 @@
   },
   {
    "resort": "Giants Ridge",
-   "opening_date": "2026-11-28",
+   "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-19"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Granite Peak",
@@ -343,7 +343,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-06"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Lake Louise",
@@ -448,7 +448,7 @@
    "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": "2027-04-18",
-   "as_of": "2026-11-07"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Northstar",
@@ -616,7 +616,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Stowe",
@@ -763,14 +763,14 @@
    "opening_date": "2026-12-02",
    "opened": false,
    "closing_date": "2027-04-04",
-   "as_of": "2026-11-05"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Wilmot Mountain",
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": "2027-03-07",
-   "as_of": "2026-11-05"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Winter Park",
