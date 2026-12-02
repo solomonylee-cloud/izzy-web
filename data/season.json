@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "source": "season calendar",
  "season": [
   {
    "resort": "Afton Alps",
    "opening_date": "2026-11-28",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Alpine Valley",
@@ -56,7 +56,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Banff Sunshine",
@@ -70,14 +70,14 @@
    "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Beech Mountain Resort",
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": "2027-03-20",
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Big Sky",
@@ -116,10 +116,10 @@
   },
   {
    "resort": "Boyne Mountain",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-11",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Breckenridge",
@@ -182,7 +182,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Crested Butte",
@@ -214,10 +214,10 @@
   },
   {
    "resort": "Deer Valley",
-   "opening_date": "2026-12-05",
-   "opened": false,
+   "opening_date": "2026-12-01",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-01"
   },
   {
    "resort": "Devil's Head Resort",
@@ -238,21 +238,21 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-05"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Giants Ridge",
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Granite Peak",
    "opening_date": "2026-11-27",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-29"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Grouse Mountain",
@@ -343,7 +343,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Lake Louise",
@@ -368,10 +368,10 @@
   },
   {
    "resort": "Little Switzerland",
-   "opening_date": "2026-11-28",
+   "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-18"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Loon Mountain",
@@ -385,7 +385,7 @@
    "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Mad River Mountain",
@@ -417,10 +417,10 @@
   },
   {
    "resort": "Mount Sunapee",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-03",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Mt. Bachelor",
@@ -448,7 +448,7 @@
    "opening_date": "2026-11-28",
    "opened": false,
    "closing_date": "2027-04-18",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Northstar",
@@ -595,7 +595,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-29"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Solitude",
@@ -616,7 +616,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "resort": "Stowe",
