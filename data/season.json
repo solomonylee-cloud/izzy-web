@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "source": "season calendar",
  "season": [
   {
@@ -77,7 +77,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": "2027-03-20",
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Big Sky",
@@ -105,7 +105,7 @@
    "opening_date": "2026-12-05",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-29"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Boston Mills / Brandywine",
@@ -158,10 +158,10 @@
   },
   {
    "resort": "Caberfae Peaks",
-   "opening_date": "2026-12-05",
+   "opening_date": "2026-12-12",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-17"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Camelback",
@@ -182,7 +182,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Crested Butte",
@@ -245,7 +245,7 @@
    "opening_date": "2026-12-04",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Granite Peak",
@@ -291,10 +291,10 @@
   },
   {
    "resort": "Jack Frost",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-12",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Jackson Hole",
@@ -368,17 +368,17 @@
   },
   {
    "resort": "Little Switzerland",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-11",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Loon Mountain",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-03",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-16"
+   "as_of": "2026-12-03"
   },
   {
    "resort": "Lutsen Mountains",
@@ -529,10 +529,10 @@
   },
   {
    "resort": "Seven Springs",
-   "opening_date": "2026-12-05",
+   "opening_date": "2026-12-11",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Sierra-at-Tahoe",
@@ -648,10 +648,10 @@
   },
   {
    "resort": "Sugarbush",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-03",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-03"
   },
   {
    "resort": "Sugarloaf",
@@ -760,17 +760,17 @@
   },
   {
    "resort": "Wildcat",
-   "opening_date": "2026-12-02",
+   "opening_date": "2026-12-05",
    "opened": false,
    "closing_date": "2027-04-04",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Wilmot Mountain",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-12",
    "opened": false,
    "closing_date": "2027-03-07",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-04"
   },
   {
    "resort": "Winter Park",
