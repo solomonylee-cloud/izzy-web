@@ -73,13 +73,6 @@
    "as_of": "2026-12-03"
   },
   {
-   "resort": "Beech Mountain Resort",
-   "opening_date": "2026-12-04",
-   "opened": false,
-   "closing_date": "2027-03-20",
-   "as_of": "2026-12-04"
-  },
-  {
    "resort": "Big Sky",
    "opening_date": "2026-11-25",
    "opened": true,
@@ -103,9 +96,9 @@
   {
    "resort": "Bolton Valley Resort",
    "opening_date": "2026-12-05",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "resort": "Boston Mills / Brandywine",
@@ -507,13 +500,6 @@
    "as_of": "2026-10-29"
   },
   {
-   "resort": "Revelstoke",
-   "opening_date": "2026-12-05",
-   "opened": false,
-   "closing_date": null,
-   "as_of": "2026-10-29"
-  },
-  {
    "resort": "Roundtop Mountain",
    "opening_date": "2026-12-12",
    "opened": false,
@@ -586,9 +572,9 @@
   {
    "resort": "Snowriver Mountain Resort",
    "opening_date": "2026-12-05",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-21"
+   "as_of": "2026-12-06"
   },
   {
    "resort": "Snowshoe",
