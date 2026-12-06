@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "events": [
     {
       "resort": "Steamboat",
@@ -47,102 +47,6 @@
       "where": "Arapahoe Basin",
       "permalink": "https://www.instagram.com/p/Df0iFH8l2lR/",
       "evidence": "80th birthday weekend Dec 4-6: free demos, apr\u00e8s parties, uphill breakfast, cake, Moonlight Dinner",
-      "confidence": "high"
-    },
-    {
-      "resort": "Jackson Hole",
-      "handle": "jacksonhole",
-      "source_type": "resort",
-      "name": "Ski in Jeans Day",
-      "start_date": "2026-12-04",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Jackson Hole",
-      "permalink": "https://www.instagram.com/p/Dgayd8zk8s9/",
-      "evidence": "Ski in Jeans Day on Fri Dec 4 kicks off the resort's season of events",
-      "confidence": "high"
-    },
-    {
-      "resort": "Revelstoke",
-      "handle": "revelstokemtnresort",
-      "source_type": "resort",
-      "name": "Winter Welcome",
-      "start_date": "2026-12-04",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Revelstoke Mountain Resort village",
-      "permalink": "https://www.instagram.com/reel/Dgf-LQztDbL/",
-      "evidence": "Village evening Dec 4 still on despite the opening delay: DJs, fire pits, shop sales, 7pm fireworks",
-      "confidence": "high"
-    },
-    {
-      "resort": "Stowe",
-      "handle": "stowemt",
-      "source_type": "resort",
-      "name": "Apr\u00e8s live music in The Den",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-05",
-      "category": "Music",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "The Den, Stowe",
-      "permalink": "https://www.instagram.com/p/DgfSFwYDdZB/",
-      "evidence": "Apr\u00e8s and live music in The Den, Fri and Sat 1-5pm, the weekend Stowe reopens",
-      "confidence": "medium"
-    },
-    {
-      "resort": "Breckenridge",
-      "handle": "breckenridgemtn",
-      "source_type": "resort",
-      "name": "Lighting of Breckenridge",
-      "start_date": "2026-12-05",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Main Street, Breckenridge",
-      "permalink": "https://www.instagram.com/p/DgdH_xMkZss/",
-      "evidence": "Dec 5 on Main Street: a dog parade, a race of hundreds of Santas and the Lighting of Breckenridge",
-      "confidence": "high"
-    },
-    {
-      "resort": "Copper Mountain",
-      "handle": "coppermtn",
-      "source_type": "resort",
-      "name": "Snowsation",
-      "start_date": "2026-12-05",
-      "end_date": null,
-      "category": "Music",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Copper Mountain",
-      "permalink": "https://www.instagram.com/p/DgLo1DADCQa/",
-      "evidence": "Snow-dance party Dec 5 with Pr\u00f3xima Parada and the John Truscelli Trio",
-      "confidence": "high"
-    },
-    {
-      "resort": "Copper Mountain",
-      "handle": "coppermtn",
-      "source_type": "resort",
-      "name": "Woodward Copper Jib Jam",
-      "start_date": "2026-12-05",
-      "end_date": null,
-      "category": "Competitions",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Eagle Hike Park, Copper Mountain",
-      "permalink": "https://www.instagram.com/p/DgLo1DADCQa/",
-      "evidence": "Woodward Copper jib jam at Eagle Hike Park on Dec 5, the same day as Snowsation",
       "confidence": "high"
     },
     {
@@ -194,38 +98,6 @@
       "confidence": "high"
     },
     {
-      "resort": "Mont Tremblant",
-      "handle": "monttremblant",
-      "source_type": "resort",
-      "name": "Mike Clay DJ set",
-      "start_date": "2026-12-05",
-      "end_date": null,
-      "category": "Music",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Place Saint-Bernard, Tremblant",
-      "permalink": "https://www.instagram.com/p/DgYPzfjAWKt/",
-      "evidence": "Mike Clay DJ set at Place Saint-Bernard Sat Dec 5, kicking off the winter event season",
-      "confidence": "high"
-    },
-    {
-      "resort": "Park City",
-      "handle": "pcski",
-      "source_type": "resort",
-      "name": "Celsius DJ Cat with nicvans",
-      "start_date": "2026-12-05",
-      "end_date": null,
-      "category": "Music",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Red Pine Lodge, Park City Mountain",
-      "permalink": "https://www.instagram.com/reel/DgdZiXZBFE_/",
-      "evidence": "Mountainside DJ set at Red Pine Lodge Sat Dec 5: opener at noon, nicvans at 2pm; lift access needed",
-      "confidence": "high"
-    },
-    {
       "resort": "Solitude",
       "handle": "solitudemountain",
       "source_type": "resort",
@@ -242,36 +114,52 @@
       "confidence": "high"
     },
     {
-      "resort": "Steamboat",
-      "handle": "steamboatresort",
+      "resort": "Whistler Blackcomb",
+      "handle": "whistlerblackcomb",
       "source_type": "resort",
-      "name": "Holiday Balloon Glow",
+      "name": "Whistler Film Festival",
       "start_date": "2026-12-05",
-      "end_date": null,
-      "category": "Festivals & holidays",
+      "end_date": "2026-12-06",
+      "category": "Community",
       "family_friendly": false,
       "free": false,
       "adults_only": false,
-      "where": "Steamboat Square",
-      "permalink": "https://www.instagram.com/p/Dga1qYkjrhS/",
-      "evidence": "Glowing hot-air balloons in the village, Dec 5, 5-6pm, first of the resort's December holiday events",
-      "confidence": "high"
+      "where": "Whistler Village",
+      "permalink": "https://www.instagram.com/p/Dgi07nJFeE9/",
+      "evidence": "Film festival with screenings and events around the village, underway the weekend of Dec 5-6",
+      "confidence": "medium"
     },
     {
-      "resort": "Winter Park",
-      "handle": "winterparkresort",
+      "resort": "Whistler Blackcomb",
+      "handle": "whistlerblackcomb",
       "source_type": "resort",
-      "name": "Deck the Slopes holiday tree lighting",
-      "start_date": "2026-12-05",
+      "name": "Garden Party at Garibaldi Lift Co",
+      "start_date": "2026-12-07",
       "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
+      "category": "Music",
+      "family_friendly": false,
       "free": false,
       "adults_only": false,
-      "where": "The Village, Winter Park Resort",
-      "permalink": "https://www.instagram.com/p/DgaceeeCUTI/",
-      "evidence": "Holiday tree lighting in the Village Sat Dec 5, 3:30-5:30pm, with music, cookies, cocoa and a Santa visit",
-      "confidence": "high"
+      "where": "Garibaldi Lift Co, Whistler",
+      "permalink": "https://www.instagram.com/p/Dgi07nJFeE9/",
+      "evidence": "Live music from Garden Party at the Garibaldi Lift Co on Monday, Dec 7",
+      "confidence": "medium"
+    },
+    {
+      "resort": "Whistler Blackcomb",
+      "handle": "whistlerblackcomb",
+      "source_type": "resort",
+      "name": "The Hairfarmers at Merlin's Bar",
+      "start_date": "2026-12-07",
+      "end_date": null,
+      "category": "Music",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Merlin's Bar, Whistler",
+      "permalink": "https://www.instagram.com/p/Dgi07nJFeE9/",
+      "evidence": "The Hairfarmers play live at Merlin's Bar on Monday, Dec 7",
+      "confidence": "medium"
     },
     {
       "resort": "Jackson Hole",
@@ -559,6 +447,22 @@
       "where": "Sunshine Village",
       "permalink": "https://www.instagram.com/p/De0BFwLFjTK/",
       "evidence": "Santa visits the mountain Dec 19-20, second of two Santa weekends in the resort's holiday lineup",
+      "confidence": "high"
+    },
+    {
+      "resort": "Heavenly",
+      "handle": "skiheavenly",
+      "source_type": "resort",
+      "name": "elderbrook on the DJ Cat",
+      "start_date": "2026-12-19",
+      "end_date": null,
+      "category": "Music",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Lakeview Lodge, Heavenly",
+      "permalink": "https://www.instagram.com/p/DglFpkHjIgO/",
+      "evidence": "Music on the DJ Cat at Lakeview Lodge Dec 19 from 1:30pm, elderbrook at 3pm; free with a pass or lift ticket",
       "confidence": "high"
     },
     {
@@ -985,9 +889,9 @@
     {
       "resort": "Jackson Hole",
       "handle": "jacksonhole",
-      "text": "The Aerial Tram opens Sat Dec 5, bringing back top-to-bottom skiing and riding",
-      "posted_date": "2026-12-02",
-      "permalink": "https://www.instagram.com/p/DgdteBgmnbD/"
+      "text": "The Aerial Tram is open for the season, with 82 inches of snow so far",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/DglGNbxzpfS/"
     },
     {
       "resort": "Whistler Blackcomb",
@@ -1013,23 +917,23 @@
     {
       "resort": "Aspen Snowmass",
       "handle": "aspensnowmass",
-      "text": "Nell Bell passed its state load test and is certified to carry riders",
-      "posted_date": "2026-11-14",
-      "permalink": "https://www.instagram.com/reel/Dfu73jgCW11/"
-    },
-    {
-      "resort": "Aspen Snowmass",
-      "handle": "aspensnowmass",
-      "text": "Aspen Mountain is now open from top to bottom",
-      "posted_date": "2026-11-29",
-      "permalink": "https://www.instagram.com/reel/DgWDUB6Nhk-/"
-    },
-    {
-      "resort": "Aspen Snowmass",
-      "handle": "aspensnowmass",
       "text": "Village Express is open, running to its mid-station for now",
       "posted_date": "2026-12-02",
       "permalink": "https://www.instagram.com/reel/DgdkDReAleq/"
+    },
+    {
+      "resort": "Aspen Snowmass",
+      "handle": "aspensnowmass",
+      "text": "Nell Bell, the new Aspen Mountain chairlift to the top of Bell Mountain, opened Dec 5",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/DglEZ3JtK-b/"
+    },
+    {
+      "resort": "Aspen Snowmass",
+      "handle": "aspensnowmass",
+      "text": "Ullrhof on Snowmass has reopened for the season",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/DglVHfotZVa/"
     },
     {
       "resort": "Vail",
@@ -1041,16 +945,16 @@
     {
       "resort": "Vail",
       "handle": "vailmtn",
-      "text": "Avanti Express (#2) opened Nov 26, with Meadows skiable down to Mid-Vail",
-      "posted_date": "2026-11-25",
-      "permalink": "https://www.instagram.com/p/DgLeHv3FlqP/"
+      "text": "Skiing and riding now reach Vail Village top to bottom via Bear Tree",
+      "posted_date": "2026-11-30",
+      "permalink": "https://www.instagram.com/p/DgYL46hlg1u/"
     },
     {
       "resort": "Vail",
       "handle": "vailmtn",
-      "text": "Skiing and riding now reach Vail Village top to bottom via Bear Tree",
-      "posted_date": "2026-11-30",
-      "permalink": "https://www.instagram.com/p/DgYL46hlg1u/"
+      "text": "Wildwood (Chair 3) opened Dec 4, along with Wildwood Smokehouse",
+      "posted_date": "2026-12-04",
+      "permalink": "https://www.instagram.com/p/DgiZjWSlvHX/"
     },
     {
       "resort": "Breckenridge",
@@ -1062,16 +966,16 @@
     {
       "resort": "Breckenridge",
       "handle": "breckenridgemtn",
-      "text": "Gold Runner Coaster on Peak 8 runs Fri-Sun, noon to 4pm, until snow buries the track",
-      "posted_date": "2026-11-25",
-      "permalink": "https://www.instagram.com/reel/DgLjauqiFc4/"
+      "text": "Upper Peak 9 opens Dec 4, reached by Beaver Run and Mercury SuperChair",
+      "posted_date": "2026-12-03",
+      "permalink": "https://www.instagram.com/p/DgfmiQykdmr/"
     },
     {
       "resort": "Breckenridge",
       "handle": "breckenridgemtn",
-      "text": "Upper Peak 9 opens Dec 4, reached by Beaver Run and Mercury SuperChair",
-      "posted_date": "2026-12-03",
-      "permalink": "https://www.instagram.com/p/DgfmiQykdmr/"
+      "text": "Gold Runner Coaster runs Sat-Sun, noon to 4pm, weather permitting",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/Dgk9A4bvmiY/"
     },
     {
       "resort": "Snowbird",
@@ -1125,13 +1029,6 @@
     {
       "resort": "Deer Valley",
       "handle": "deervalleyresort",
-      "text": "2026/27 adds the Hail Peak Express chairlift, seven new runs and 200 more skiable acres",
-      "posted_date": "2026-11-05",
-      "permalink": "https://www.instagram.com/reel/DfYDe_rxbcg/"
-    },
-    {
-      "resort": "Deer Valley",
-      "handle": "deervalleyresort",
       "text": "Daily skier numbers are capped; Ikon Pass holders must reserve ski days in advance",
       "posted_date": "2026-11-18",
       "permalink": "https://www.instagram.com/reel/Df5qiLBxlSh/"
@@ -1142,6 +1039,13 @@
       "text": "The new flagship Deer Valley Store is open, with The Deer Valley Chalet premium shop inside",
       "posted_date": "2026-12-02",
       "permalink": "https://www.instagram.com/reel/DgdD9R1B8n5/"
+    },
+    {
+      "resort": "Deer Valley",
+      "handle": "deervalleyresort",
+      "text": "Opened for the 2026/27 season on Dec 5",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/Dgk1oSRNsrD/"
     },
     {
       "resort": "Big Sky",
@@ -1167,13 +1071,6 @@
     {
       "resort": "Copper Mountain",
       "handle": "coppermtn",
-      "text": "Pitchfork lift and the Green Acres Learning Area are open; Ski & Ride School is underway",
-      "posted_date": "2026-11-25",
-      "permalink": "https://www.instagram.com/p/DgK9oA8h-oF/"
-    },
-    {
-      "resort": "Copper Mountain",
-      "handle": "coppermtn",
       "text": "Excelerator opened Nov 27 with access to Ptarmigan, bringing top-to-bottom skiing",
       "posted_date": "2026-11-26",
       "permalink": "https://www.instagram.com/p/DgOD29JuzGj/"
@@ -1186,11 +1083,11 @@
       "permalink": "https://www.instagram.com/p/DgOD29JuzGj/"
     },
     {
-      "resort": "Winter Park",
-      "handle": "winterparkresort",
-      "text": "The Coca-Cola tubing hill opened Nov 26; spots are booked ahead",
-      "posted_date": "2026-11-26",
-      "permalink": "https://www.instagram.com/reel/DgNwNbtBaEQ/"
+      "resort": "Copper Mountain",
+      "handle": "coppermtn",
+      "text": "Woodward Express opens Sat Dec 5 with access to Vein Glory; Gem Lift in Green Acres starts too",
+      "posted_date": "2026-12-04",
+      "permalink": "https://www.instagram.com/p/Dgig-R7FZXf/"
     },
     {
       "resort": "Winter Park",
@@ -1207,18 +1104,11 @@
       "permalink": "https://www.instagram.com/p/DggLhQmDV-C/"
     },
     {
-      "resort": "Keystone",
-      "handle": "keystoneresort",
-      "text": "Parking is free at River Run Village and Mountain House East; Mountain House West is paid",
-      "posted_date": "2026-11-19",
-      "permalink": "https://www.instagram.com/p/Df8K90yl7Yt/"
-    },
-    {
-      "resort": "Keystone",
-      "handle": "keystoneresort",
-      "text": "Mozart and Paymaster opened Thanksgiving week, bringing open terrain to nearly 200 acres",
-      "posted_date": "2026-11-27",
-      "permalink": "https://www.instagram.com/p/DgQtkUNjZD8/"
+      "resort": "Winter Park",
+      "handle": "winterparkresort",
+      "text": "The Gondola is spinning for the season",
+      "posted_date": "2026-12-04",
+      "permalink": "https://www.instagram.com/reel/Dgi6tOOzH2w/"
     },
     {
       "resort": "Keystone",
@@ -1226,6 +1116,20 @@
       "text": "The next round of night skiing, 4-7pm under the lights, begins Dec 19",
       "posted_date": "2026-11-27",
       "permalink": "https://www.instagram.com/p/DgQtkUNjZD8/"
+    },
+    {
+      "resort": "Keystone",
+      "handle": "keystoneresort",
+      "text": "Outpost Gondola, Santiago and Discovery open Dec 5, bringing 16 of 21 lifts",
+      "posted_date": "2026-12-04",
+      "permalink": "https://www.instagram.com/reel/Dgizj8euhTD/"
+    },
+    {
+      "resort": "Keystone",
+      "handle": "keystoneresort",
+      "text": "Timber Ridge on-mountain restaurant opens Sat Dec 5",
+      "posted_date": "2026-12-04",
+      "permalink": "https://www.instagram.com/reel/Dgizj8euhTD/"
     },
     {
       "resort": "Brighton",
@@ -1261,6 +1165,13 @@
       "text": "The new Snowdon Quad, a $7.2 million fixed-grip lift, opened Nov 27, replacing the Snowdon Triple",
       "posted_date": "2026-11-27",
       "permalink": "https://www.instagram.com/reel/DgQEMfKtk97/"
+    },
+    {
+      "resort": "Killington",
+      "handle": "killingtonmtn",
+      "text": "The Superstar Six opened to the public for the season Dec 5",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/p/DgkxqziDPvl/"
     },
     {
       "resort": "Park City",
@@ -1321,13 +1232,6 @@
     {
       "resort": "Beaver Creek",
       "handle": "beavercreek",
-      "text": "Opened Nov 28 with Centennial Express; beginners use Haymeadow Express and the Snowflake Carpet",
-      "posted_date": "2026-11-27",
-      "permalink": "https://www.instagram.com/reel/DgQ0iWOv0kp/"
-    },
-    {
-      "resort": "Beaver Creek",
-      "handle": "beavercreek",
       "text": "Paid parking is in the Elk and Bear lots, with free shuttles to the base",
       "posted_date": "2026-11-27",
       "permalink": "https://www.instagram.com/reel/DgQ0iWOv0kp/"
@@ -1338,6 +1242,13 @@
       "text": "Saddle Press, a new European-style cafe, has opened at Spruce Saddle",
       "posted_date": "2026-12-02",
       "permalink": "https://www.instagram.com/reel/DgdcChnPXsn/"
+    },
+    {
+      "resort": "Beaver Creek",
+      "handle": "beavercreek",
+      "text": "Red Buffalo Park opens Dec 5 via Cinch Express, top to bottom on Red Buffalo, Cinch and Gold Dust",
+      "posted_date": "2026-12-04",
+      "permalink": "https://www.instagram.com/p/Dgi0RXOH2ZQ/"
     },
     {
       "resort": "Steamboat",
@@ -1405,13 +1316,6 @@
     {
       "resort": "Solitude",
       "handle": "solitudemountain",
-      "text": "Link, Moonbeam and Apex are spinning for the season",
-      "posted_date": "2026-11-25",
-      "permalink": "https://www.instagram.com/reel/DgLSEEbyfZ0/"
-    },
-    {
-      "resort": "Solitude",
-      "handle": "solitudemountain",
       "text": "Eagle lift opened Nov 27 for its first turns of the season",
       "posted_date": "2026-11-27",
       "permalink": "https://www.instagram.com/reel/DgQlk5Dp5nz/"
@@ -1422,6 +1326,13 @@
       "text": "Parking free through Dec 17; from Dec 18, reservations needed before 11am Fri-Sun and holidays",
       "posted_date": "2026-12-04",
       "permalink": "https://www.instagram.com/p/DgiBZUxpUYS/"
+    },
+    {
+      "resort": "Solitude",
+      "handle": "solitudemountain",
+      "text": "Powderhorn opened for the season Dec 5",
+      "posted_date": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/DglR_jwpLaA/"
     },
     {
       "resort": "Mt. Bachelor",
@@ -1471,13 +1382,6 @@
       "text": "Sky Express opens Fri Dec 4, adding more terrain on the California side",
       "posted_date": "2026-12-02",
       "permalink": "https://www.instagram.com/reel/Dgdc5tuyCFQ/"
-    },
-    {
-      "resort": "Stowe",
-      "handle": "stowemt",
-      "text": "The Lookout Double is now Fletcher's Lookout, honoring 45 years of lift maintenance by Mark Fletcher",
-      "posted_date": "2026-11-06",
-      "permalink": "https://www.instagram.com/p/DfZmjRGl6WP/"
     },
     {
       "resort": "Stowe",
