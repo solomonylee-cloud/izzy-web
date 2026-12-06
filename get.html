@@ -185,6 +185,16 @@
     if (plat !== 'desktop') {
       (plat === 'ios' ? and : ios).classList.replace('is-primary', 'is-secondary');
     }
+    // Paid-ad visitors on a phone go straight to their store (founder go 2026-12-06). Measured 10-31..12-04:
+    // ~2,880 ad visitors loaded this page but only ~27 devices ever reached the App Store page, and those
+    // converted ~12/27 — the extra tap here was the leak. Only Meta ad links (utm_source=meta & utm_medium=paid)
+    // jump; in-app invites, the check-in SMS, the newsletter and desktop still see this page and the Lift Line.
+    // Add &stay=1 to an ad link to see the page anyway (testing).
+    var qs = new URLSearchParams(location.search);
+    if (plat !== 'desktop' && qs.get('utm_source') === 'meta' && qs.get('utm_medium') === 'paid' && !qs.has('stay')) {
+      $('get-note').textContent = plat === 'ios' ? 'Opening the App Store…' : 'Opening Google Play…';
+      location.replace(STORE[plat]);
+    }
   })();
   // Store-button taps (2026-11-06): if the visitor said OK to the Meta pixel, count the tap as StoreClick, give
   // the pixel a moment to send, then go to the store. Without consent the link just works as a normal link.
