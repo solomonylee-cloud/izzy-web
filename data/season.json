@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-06",
  "source": "season calendar",
  "season": [
   {
@@ -340,10 +340,10 @@
   },
   {
    "resort": "Kirkwood",
-   "opening_date": "2026-12-04",
-   "opened": false,
+   "opening_date": "2026-11-23",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-05"
   },
   {
    "resort": "Lake Louise",
@@ -627,10 +627,10 @@
   },
   {
    "resort": "Stratton",
-   "opening_date": "2026-11-25",
-   "opened": false,
+   "opening_date": "2026-12-05",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-21"
+   "as_of": "2026-12-05"
   },
   {
    "resort": "Sugar Bowl Resort",
