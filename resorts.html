@@ -429,6 +429,8 @@
         var o = e.opening_date, c = e.closing_date, cls, txt;
         if (c && c < today)            { cls = 'is-tbd';       txt = 'Closed for the season'; }
         else if (b.opened && o <= today) { cls = 'is-open';    txt = 'Open now'; }
+        // A projected date that has passed with no confirmed opening reads as stale (founder 2026-12-06): say so plainly.
+        else if (o < today)            { cls = 'is-projected'; txt = 'Was due ' + fmt(o) + ', not confirmed yet'; }
         else                           { cls = 'is-projected'; txt = 'Projected ' + fmt(o); }
         mark.className = 'r-open ' + cls; mark.textContent = txt;
         if (b.stamp) mark.title = (b.from === 'post' ? 'From the resort’s own post, ' : 'From the resort’s own site, checked ') + fmt(b.stamp);
