@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-08",
  "source": "season calendar",
  "season": [
   {
@@ -417,10 +417,10 @@
   },
   {
    "resort": "Mt. Bachelor",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-12",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-08"
   },
   {
    "resort": "Mt. Brighton",
@@ -578,10 +578,10 @@
   },
   {
    "resort": "Snowshoe",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-11",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-08"
   },
   {
    "resort": "Solitude",
@@ -599,10 +599,10 @@
   },
   {
    "resort": "Stevens Pass",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-11",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-08"
   },
   {
    "resort": "Stowe",
