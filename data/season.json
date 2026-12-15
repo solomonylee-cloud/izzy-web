@@ -348,9 +348,9 @@
   {
    "resort": "Le Massif de Charlevoix",
    "opening_date": "2026-12-05",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-15"
   },
   {
    "resort": "Liberty Mountain",
