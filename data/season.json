@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-15",
  "source": "season calendar",
  "season": [
   {
@@ -40,9 +40,9 @@
   {
    "resort": "Aspen Highlands",
    "opening_date": "2026-12-12",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-12"
   },
   {
    "resort": "Aspen Snowmass",
@@ -145,9 +145,9 @@
   {
    "resort": "Buttermilk",
    "opening_date": "2026-12-12",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-12"
   },
   {
    "resort": "Caberfae Peaks",
@@ -305,10 +305,10 @@
   },
   {
    "resort": "June Mountain",
-   "opening_date": "2026-12-19",
-   "opened": false,
+   "opening_date": "2026-12-12",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-12"
   },
   {
    "resort": "Keystone",
@@ -418,9 +418,9 @@
   {
    "resort": "Mt. Bachelor",
    "opening_date": "2026-12-12",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-12"
   },
   {
    "resort": "Mt. Brighton",
@@ -529,10 +529,10 @@
   },
   {
    "resort": "SilverStar Mountain Resort",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-11",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-11"
   },
   {
    "resort": "Ski Butternut",
