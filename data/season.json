@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "source": "season calendar",
  "season": [
   {
@@ -263,10 +263,10 @@
   },
   {
    "resort": "Hidden Valley MO",
-   "opening_date": "2026-12-12",
+   "opening_date": "2026-12-31",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-16"
   },
   {
    "resort": "Hidden Valley PA",
@@ -284,10 +284,10 @@
   },
   {
    "resort": "Jack Frost",
-   "opening_date": "2026-12-12",
+   "opening_date": "2026-12-19",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-16"
   },
   {
    "resort": "Jackson Hole",
@@ -439,9 +439,9 @@
   {
    "resort": "Nakiska",
    "opening_date": "2026-11-28",
-   "opened": false,
+   "opened": true,
    "closing_date": "2027-04-18",
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-16"
   },
   {
    "resort": "Northstar",
@@ -498,6 +498,13 @@
    "opened": false,
    "closing_date": null,
    "as_of": "2026-10-29"
+  },
+  {
+   "resort": "Revelstoke",
+   "opening_date": "2026-12-11",
+   "opened": true,
+   "closing_date": null,
+   "as_of": "2026-12-16"
   },
   {
    "resort": "Roundtop Mountain",
