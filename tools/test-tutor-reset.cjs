@@ -202,6 +202,32 @@ test('a failed sign-out is said, and "Try again" repeats only the sign-out, for 
   assert.ok(p.calls.filter((c) => c[0].startsWith('signOut')).every((c) => c[1] === true));
 });
 
+// R2-02: the two states that could otherwise repeat for ever say how to get out.
+const NEW_LINK = /ask for a new link in Izzy Tutor/;
+
+test('a second refusal says to ask for a new link', async (t) => {
+  const p = page(t, LINK, { verify: [{ error: { status: 422 } }, { error: { status: 422 } }] });
+  await p.press();
+  assert.doesNotMatch(p.el('formErr').textContent, NEW_LINK);
+  await p.press();
+  assert.match(p.el('formErr').textContent, NEW_LINK);
+});
+
+test('a save that never answers says to ask for a new link from the second wait', async (t) => {
+  const p = page(t, LINK, { update: [held().reply] });
+  await p.press();
+  await p.wait();
+  assert.doesNotMatch(p.el('formErr').textContent, NEW_LINK);
+  await p.press();
+  await p.wait();
+  assert.match(p.el('formErr').textContent, NEW_LINK);
+});
+
+test('a link with its end cut off says what to do', (t) => {
+  const p = page(t, '');
+  assert.match(p.el('msg').textContent, /copy the whole link into your browser, or open the email in another mail app/);
+});
+
 test('the page: our script first, no referrer, a locked policy, nothing from another host, the library pinned, marked as a test page', () => {
   assert.ok(HTML.indexOf('reset-staging.js') < HTML.indexOf('supabase-js@'));
   assert.match(HTML, /name="referrer" content="no-referrer"/);

@@ -20,6 +20,7 @@
   var EXPIRED = 'This reset link has expired (it works for 10 minutes) or was already used. Ask for a new one in Izzy Tutor: Grown-ups, then Forgot password?';
   var NOT_CHANGED = 'Your password was not changed. Check the connection and press Save password again.';
   var WAITING = 'We are still waiting for an answer. Press Save password again to check.';
+  var ASK_NEW = ' If this keeps happening, ask for a new link in Izzy Tutor: Grown-ups, then Forgot password?';
   var DONE = 'Sign in on the iPad with your new password. Other devices will be signed out within the hour.';
   var NOT_SIGNED_OUT = 'Sign in on the iPad with your new password. We could not sign out your other devices. Press Try again.';
 
@@ -28,7 +29,7 @@
     return;
   }
   if (!tokenHash || type !== 'recovery') {
-    say('This link is incomplete', 'Open the newest reset email and tap its button.');
+    say('This link is incomplete', 'Open the newest reset email and tap its button. If you see this again, copy the whole link into your browser, or open the email in another mail app.');
     return;
   }
 
@@ -38,6 +39,13 @@
   var saving = false;
   var pending = { verify: null, update: null };
   $('resetForm').hidden = false;
+
+  // The first time, try again; from the second time, also say how to start over (R2-02).
+  var seen = {};
+  function failAgain(line) {
+    seen[line] = (seen[line] || 0) + 1;
+    return fail(seen[line] > 1 ? line + ASK_NEW : line);
+  }
 
   function bounded(promise) {
     return Promise.race([promise, new Promise(function (_resolve, reject) { setTimeout(function () { reject(new Error('timeout')); }, WAIT_MS); })]);
@@ -88,7 +96,7 @@
       if (v.error) {
         // Only an answer about the LINK ends the page. Anything else (no network, 429, 5xx) did not spend it.
         var gone = v.error.code === 'otp_expired' || v.error.code === 'otp_disabled' || v.error.status === 401 || v.error.status === 403;
-        return gone ? stop('Link no longer works', EXPIRED) : fail(NOT_CHANGED);
+        return gone ? stop('Link no longer works', EXPIRED) : failAgain(NOT_CHANGED);
       }
       verified = true;
     }
@@ -100,9 +108,9 @@
       if (u.error.code === 'weak_password') return fail('Choose a longer or less common password.');
       if (!u.error.status || u.error.status >= 500) {
         unsure = true;
-        return fail(WAITING);
+        return failAgain(WAITING);
       }
-      return fail(NOT_CHANGED);
+      return failAgain(NOT_CHANGED);
     }
     $('pw1').value = '';
     $('pw2').value = '';
@@ -120,10 +128,10 @@
       .catch(function (e) {
         if (e && e.message === 'timeout') {
           if (pending.update) unsure = true;
-          return fail(WAITING);
+          return failAgain(WAITING);
         }
         lockFields(false);
-        fail(NOT_CHANGED);
+        failAgain(NOT_CHANGED);
       })
       .then(function () { saving = false; $('saveBtn').disabled = false; });
   });
