@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src https://mwvblolbewvjxnfhunbm.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Reset your Izzy Tutor password</title>
+<style>
+body{margin:0;font-family:ui-rounded,system-ui,sans-serif;background:#f7fafc;color:#1a202c}
+main{max-width:440px;margin:10vh auto;padding:24px}
+h1{font-size:24px} p,label{font-size:16px;line-height:1.5}
+label{display:block;margin-top:14px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;margin-top:6px;border-radius:12px;border:1px solid #718096;font-size:16px}
+button{width:100%;margin-top:18px;min-height:48px;border:0;border-radius:999px;background:#1B426B;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+button:disabled{opacity:.5} #formErr{color:#9b1c1c;min-height:24px;margin:12px 0 0}
+</style>
+</head><body>
+<main>
+  <p><strong>Test page.</strong> This is the testing version of Izzy Tutor.</p>
+  <h1 id="title">Set a new password</h1>
+  <p id="msg">For your Izzy Tutor grown-up account. The link in the email works for 10 minutes.</p>
+  <form id="resetForm" hidden novalidate>
+    <label for="pw1">New password (at least 10 characters)</label>
+    <input id="pw1" type="password" autocomplete="new-password">
+    <label for="pw2">Password again</label>
+    <input id="pw2" type="password" autocomplete="new-password">
+    <p id="formErr" role="alert"></p>
+    <button id="saveBtn" type="submit">Save password</button>
+  </form>
+  <button id="againBtn" type="button" hidden>Try again</button>
+  <noscript><p>Turn on JavaScript to set a new password.</p></noscript>
+</main>
+<script src="reset-staging.js"></script>
+<script src="../vendor/supabase-js@2.110.7.umd.js" integrity="sha384-hazsLVND17GNLVdtV19te6qbFT2YuLgl8SamcF+QR5eIOC+W4dGKrUNMxU1jH1zD"></script>
+</body></html>
