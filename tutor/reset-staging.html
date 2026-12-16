@@ -16,8 +16,9 @@ button:disabled{opacity:.5} #formErr{color:#9b1c1c;min-height:24px;margin:12px 0
 </style>
 </head><body>
 <main>
+  <p><strong>Test page.</strong> This is the testing version of Izzy Tutor.</p>
   <h1 id="title">Set a new password</h1>
-  <p id="msg">For your Izzy Tutor grown-up account.</p>
+  <p id="msg">For your Izzy Tutor grown-up account. The link in the email works for 10 minutes.</p>
   <form id="resetForm" hidden novalidate>
     <label for="pw1">New password (at least 10 characters)</label>
     <input id="pw1" type="password" autocomplete="new-password">
@@ -26,8 +27,9 @@ button:disabled{opacity:.5} #formErr{color:#9b1c1c;min-height:24px;margin:12px 0
     <p id="formErr" role="alert"></p>
     <button id="saveBtn" type="submit">Save password</button>
   </form>
+  <button id="againBtn" type="button" hidden>Try again</button>
   <noscript><p>Turn on JavaScript to set a new password.</p></noscript>
 </main>
-<script src="../vendor/supabase-js@2.110.7.umd.js" integrity="sha384-hazsLVND17GNLVdtV19te6qbFT2YuLgl8SamcF+QR5eIOC+W4dGKrUNMxU1jH1zD"></script>
 <script src="reset-staging.js"></script>
+<script src="../vendor/supabase-js@2.110.7.umd.js" integrity="sha384-hazsLVND17GNLVdtV19te6qbFT2YuLgl8SamcF+QR5eIOC+W4dGKrUNMxU1jH1zD"></script>
 </body></html>
