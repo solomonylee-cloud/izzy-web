@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "source": "season calendar",
  "season": [
   {
@@ -270,10 +270,10 @@
   },
   {
    "resort": "Hidden Valley PA",
-   "opening_date": "2026-12-12",
+   "opening_date": "2026-12-19",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-17"
   },
   {
    "resort": "Hunter Mountain",
