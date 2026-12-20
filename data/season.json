@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-20",
  "source": "season calendar",
  "season": [
   {
@@ -200,10 +200,10 @@
   },
   {
    "resort": "Cypress Mountain",
-   "opening_date": "2026-11-28",
-   "opened": false,
+   "opening_date": "2026-12-17",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-17"
   },
   {
    "resort": "Deer Valley",
@@ -585,10 +585,10 @@
   },
   {
    "resort": "Snowshoe",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-18",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-18"
   },
   {
    "resort": "Solitude",
@@ -697,10 +697,10 @@
   },
   {
    "resort": "The Highlands",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-17",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-17"
   },
   {
    "resort": "The Summit at Snoqualmie",
