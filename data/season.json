@@ -53,10 +53,10 @@
   },
   {
    "resort": "Attitash",
-   "opening_date": "2026-12-04",
+   "opening_date": "2026-12-20",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Banff Sunshine",
@@ -102,10 +102,10 @@
   },
   {
    "resort": "Boston Mills / Brandywine",
-   "opening_date": "2026-12-18",
+   "opening_date": "2026-12-26",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Boyne Mountain",
@@ -270,10 +270,10 @@
   },
   {
    "resort": "Hidden Valley PA",
-   "opening_date": "2026-12-19",
+   "opening_date": "2026-12-25",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Hunter Mountain",
@@ -298,10 +298,10 @@
   },
   {
    "resort": "Jiminy Peak",
-   "opening_date": "2026-11-27",
+   "opening_date": "2026-12-26",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "June Mountain",
@@ -480,10 +480,10 @@
   },
   {
    "resort": "Paoli Peaks",
-   "opening_date": "2026-12-18",
+   "opening_date": "2027-01-02",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Park City",
@@ -543,10 +543,10 @@
   },
   {
    "resort": "Ski Butternut",
-   "opening_date": "2026-12-11",
+   "opening_date": "2026-12-26",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Snow Creek",
