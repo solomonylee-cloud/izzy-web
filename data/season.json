@@ -67,10 +67,10 @@
   },
   {
    "resort": "Beaver Creek",
-   "opening_date": "2026-11-28",
-   "opened": false,
+   "opening_date": "2026-12-21",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Big Sky",
@@ -137,10 +137,10 @@
   },
   {
    "resort": "Buck Hill",
-   "opening_date": "2026-12-04",
-   "opened": false,
+   "opening_date": "2026-12-21",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Buttermilk",
@@ -158,10 +158,10 @@
   },
   {
    "resort": "Camelback",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-21",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Copper Mountain",
@@ -257,9 +257,9 @@
   {
    "resort": "Heavenly",
    "opening_date": "2026-11-20",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-20"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Hidden Valley MO",
@@ -424,10 +424,10 @@
   },
   {
    "resort": "Mt. Brighton",
-   "opening_date": "2026-12-09",
-   "opened": false,
+   "opening_date": "2026-12-21",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Mt. Norquay",
@@ -446,9 +446,9 @@
   {
    "resort": "Northstar",
    "opening_date": "2026-11-20",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-20"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Ober Mountain",
@@ -515,10 +515,10 @@
   },
   {
    "resort": "Schweitzer",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-21",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Seven Springs",
@@ -564,10 +564,10 @@
   },
   {
    "resort": "Snowbasin",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-21",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Snowbird",
@@ -613,10 +613,10 @@
   },
   {
    "resort": "Stowe",
-   "opening_date": "2026-11-25",
-   "opened": false,
+   "opening_date": "2026-11-28",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-21"
   },
   {
    "resort": "Stratton",
