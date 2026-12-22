@@ -227,4 +227,29 @@
   applyEv();applyRc();show(location.hash==='#resorts'?'resorts':'events');
 })();
 </script>
+<script>
+(function(){
+  var ALIAS={'mont tremblant':'tremblant'}, MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function fmt(iso){var d=iso.split('-');return MONTHS[+d[1]-1]+' '+(+d[2]);}
+  function get(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.json();}).catch(function(){return {};});}
+  function byName(d){var m={};((d&&d.season)||[]).forEach(function(e){var k=(e.resort||'').toLowerCase();if(e.opening_date)m[ALIAS[k]||k]=e;});return m;}
+  var t=new Date(), today=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
+  Promise.all([get('data/season.json'),get('data/events.json')]).then(function(ds){
+    var cal=byName(ds[0]), posts=byName(ds[1]);
+    document.querySelectorAll('.rc').forEach(function(card){
+      var e=cal[card.dataset.name], post=posts[card.dataset.name], p=card.querySelector('.rc-season');
+      if(!e||!p)return;
+      var open=e.opened===true&&e.opening_date<=today, closed=e.closing_date&&e.closing_date<today;
+      if(!open&&!closed&&post&&(post.posted_date||'')>(e.as_of||''))return;
+      var mark=document.createElement('b');mark.style.fontSize='15px';
+      mark.className='r-open '+(closed?'is-tbd':open?'is-open':'is-projected');
+      mark.textContent=closed?'Closed for the season':open?'Open now':'Projected '+fmt(e.opening_date);
+      if(e.as_of)mark.title='From the resort’s own site, checked '+fmt(e.as_of);
+      var link=p.querySelector('a'), label=p.querySelector('span');
+      p.className='rc-season';p.textContent='';p.appendChild(label);p.appendChild(mark);
+      if(link&&post&&post.opening_date===e.opening_date){p.appendChild(document.createTextNode(' '));p.appendChild(link);}
+    });
+  });
+})();
+</script>
 </body></html>
