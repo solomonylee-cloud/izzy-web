@@ -73,6 +73,13 @@
    "as_of": "2026-12-21"
   },
   {
+   "resort": "Big Bear Mountain Resort",
+   "opening_date": "2026-11-25",
+   "opened": true,
+   "closing_date": null,
+   "as_of": "2026-12-22"
+  },
+  {
    "resort": "Big Sky",
    "opening_date": "2026-11-25",
    "opened": true,
@@ -558,9 +565,9 @@
   {
    "resort": "Snow Valley",
    "opening_date": "2026-11-27",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-29"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Snowbasin",
