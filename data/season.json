@@ -180,9 +180,9 @@
   {
    "resort": "Crested Butte",
    "opening_date": "2026-11-25",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Crotched Mountain",
@@ -228,10 +228,10 @@
   },
   {
    "resort": "Fernie Alpine Resort",
-   "opening_date": "2026-12-04",
-   "opened": false,
+   "opening_date": "2026-12-14",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Giants Ridge",
@@ -319,10 +319,10 @@
   },
   {
    "resort": "Kicking Horse",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-19",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-06"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Killington",
@@ -474,9 +474,9 @@
   {
    "resort": "Panorama",
    "opening_date": "2026-12-04",
-   "opened": false,
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Paoli Peaks",
@@ -606,10 +606,10 @@
   },
   {
    "resort": "Stevens Pass",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-13",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Stowe",
@@ -754,9 +754,9 @@
   {
    "resort": "Wildcat",
    "opening_date": "2026-12-05",
-   "opened": false,
+   "opened": true,
    "closing_date": "2027-04-04",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-22"
   },
   {
    "resort": "Wilmot Mountain",
