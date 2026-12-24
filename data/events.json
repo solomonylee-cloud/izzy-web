@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-24",
   "events": [
     {
       "resort": "Breckenridge",
@@ -98,6 +98,22 @@
       "confidence": "high"
     },
     {
+      "resort": "Whistler Blackcomb",
+      "handle": "whistlerblackcomb",
+      "source_type": "resort",
+      "name": "Wintersphere & Festival of Trees",
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-02",
+      "category": "Festivals & holidays",
+      "family_friendly": true,
+      "free": true,
+      "adults_only": false,
+      "where": "Whistler Conference Centre",
+      "permalink": "https://www.instagram.com/p/DhQP-9GD2XE/",
+      "evidence": "Free indoor holiday maze, crafts and Santa visits, Dec 19 to Jan 2; closed Dec 25",
+      "confidence": "high"
+    },
+    {
       "resort": "Palisades Tahoe",
       "handle": "palisadestahoe",
       "source_type": "resort",
@@ -159,86 +175,6 @@
       "where": "The Village at Palisades Tahoe",
       "permalink": "https://www.instagram.com/p/DhLsbuaGARv/",
       "evidence": "Santa is in the Village Dec 21-24 for photos",
-      "confidence": "high"
-    },
-    {
-      "resort": "Palisades Tahoe",
-      "handle": "palisadestahoe",
-      "source_type": "resort",
-      "name": "Storytime with Santa",
-      "start_date": "2026-12-21",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "The Village at Palisades Tahoe",
-      "permalink": "https://www.instagram.com/p/DhLsbuaGARv/",
-      "evidence": "Santa shares a story in the Village on Dec 21",
-      "confidence": "high"
-    },
-    {
-      "resort": "Revelstoke",
-      "handle": "revelstokemtnresort",
-      "source_type": "resort",
-      "name": "Photos with Santa",
-      "start_date": "2026-12-21",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "Revelstoke Mountain Resort",
-      "permalink": "https://www.instagram.com/p/DhGrV7Xn-bJ/",
-      "evidence": "Santa is on the mountain for photos on Dec 21",
-      "confidence": "high"
-    },
-    {
-      "resort": "Arapahoe Basin",
-      "handle": "arapahoe_basin",
-      "source_type": "resort",
-      "name": "Rise & Shine Rando Uphill Race",
-      "start_date": "2026-12-22",
-      "end_date": null,
-      "category": "Competitions",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Arapahoe Basin",
-      "permalink": "https://www.instagram.com/p/Dgvgkj5l9ID/",
-      "evidence": "Fourth Rise & Shine rando uphill race on Dec 22; registration via the events page",
-      "confidence": "high"
-    },
-    {
-      "resort": "Breckenridge",
-      "handle": "breckenridgemtn",
-      "source_type": "resort",
-      "name": "Climb & Dine Dinner at Tenmile Station",
-      "start_date": "2026-12-23",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Tenmile Station, Peak 9, Breckenridge",
-      "permalink": "https://www.instagram.com/reel/DhBP8CdxyGB/",
-      "evidence": "Skin or snowshoe up Peak 9 on Dec 23 to a holiday dinner with live music at TenMile Station; book ahead",
-      "confidence": "high"
-    },
-    {
-      "resort": "Lake Louise",
-      "handle": "skilouise",
-      "source_type": "resort",
-      "name": "Ski with Santa",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-24",
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "Lake Louise Ski Resort",
-      "permalink": "https://www.instagram.com/reel/DgxzcC3yJXg/",
-      "evidence": "Santa skis the slopes again on Dec 23 and 24",
       "confidence": "high"
     },
     {
@@ -322,6 +258,38 @@
       "confidence": "high"
     },
     {
+      "resort": "Keystone",
+      "handle": "keystoneresort",
+      "source_type": "resort",
+      "name": "Avy Dogs and Donuts",
+      "start_date": "2026-12-24",
+      "end_date": null,
+      "category": "Community",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Timber Ridge, North Peak, Keystone",
+      "permalink": "https://www.instagram.com/p/DhN96xWEmj5/",
+      "evidence": "Avalanche dog rescue demo at noon on Dec 24, with donuts; more select Thursdays to follow",
+      "confidence": "high"
+    },
+    {
+      "resort": "Lake Louise",
+      "handle": "skilouise",
+      "source_type": "resort",
+      "name": "Ski with Santa",
+      "start_date": "2026-12-24",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": true,
+      "free": false,
+      "adults_only": false,
+      "where": "Lake Louise Ski Resort",
+      "permalink": "https://www.instagram.com/p/DhTzarvksMt/",
+      "evidence": "Santa and an elf ski the slopes Dec 24, 10am to 1pm, with candy and holiday wishes",
+      "confidence": "high"
+    },
+    {
       "resort": "Mt. Bachelor",
       "handle": "mtbachelor",
       "source_type": "resort",
@@ -381,8 +349,8 @@
       "free": false,
       "adults_only": false,
       "where": "Revelstoke Mountain Resort",
-      "permalink": "https://www.instagram.com/p/DhGrV7Xn-bJ/",
-      "evidence": "Take some laps with Santa on Christmas Eve, Dec 24",
+      "permalink": "https://www.instagram.com/p/DhTeWojDVFW/",
+      "evidence": "Take a few laps with Santa on Christmas Eve, Dec 24, starting at 11am",
       "confidence": "high"
     },
     {
@@ -418,6 +386,38 @@
       "confidence": "high"
     },
     {
+      "resort": "Winter Park",
+      "handle": "winterparkresort",
+      "source_type": "resort",
+      "name": "Christmas Eve Dinner",
+      "start_date": "2026-12-24",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Winter Park Resort",
+      "permalink": "https://www.instagram.com/reel/DhRBaV1BDW_/",
+      "evidence": "Christmas Eve dinner served 1-5pm, ahead of the evening gondola rides",
+      "confidence": "high"
+    },
+    {
+      "resort": "Winter Park",
+      "handle": "winterparkresort",
+      "source_type": "resort",
+      "name": "Christmas Eve Gondola Rides and Apr\u00e8s at Sunspot",
+      "start_date": "2026-12-24",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Sunspot, top of the Gondola, Winter Park Resort",
+      "permalink": "https://www.instagram.com/reel/DhRBaV1BDW_/",
+      "evidence": "Gondola rides 4-8pm, last ride up 7pm, no lift ticket needed; cookie decorating and live music",
+      "confidence": "high"
+    },
+    {
       "resort": "Banff Sunshine",
       "handle": "sunshinevillage",
       "source_type": "resort",
@@ -434,6 +434,38 @@
       "confidence": "high"
     },
     {
+      "resort": "Brighton",
+      "handle": "brightonresort",
+      "source_type": "resort",
+      "name": "Santa Skis Free",
+      "start_date": "2026-12-25",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": true,
+      "free": true,
+      "adults_only": false,
+      "where": "Brighton Resort ticket window; group ride from the top of Majestic",
+      "permalink": "https://www.instagram.com/reel/DhTzSyOIUCX/",
+      "evidence": "First 200 guests in full holiday costume ride free on Christmas Day; Santa group ride at 11am",
+      "confidence": "high"
+    },
+    {
+      "resort": "Jackson Hole",
+      "handle": "jacksonhole",
+      "source_type": "resort",
+      "name": "Christmas Day half-day lift tickets",
+      "start_date": "2026-12-25",
+      "end_date": null,
+      "category": "Specials",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Jackson Hole Mountain Resort",
+      "permalink": "https://www.instagram.com/p/DhQwWQ7pSru/",
+      "evidence": "$100-per-person afternoon half-day tickets on Christmas Day, with free parking from noon",
+      "confidence": "high"
+    },
+    {
       "resort": "Mt. Bachelor",
       "handle": "mtbachelor",
       "source_type": "resort",
@@ -447,6 +479,38 @@
       "where": "Near West Village Lodge, Mt. Bachelor",
       "permalink": "https://www.instagram.com/reel/Dg-1nX1AdzE/",
       "evidence": "Group ride in Santa gear on Christmas Day at 11am from near West Village Lodge; families invited",
+      "confidence": "high"
+    },
+    {
+      "resort": "Keystone",
+      "handle": "keystoneresort",
+      "source_type": "resort",
+      "name": "Community Rail Jam",
+      "start_date": "2026-12-26",
+      "end_date": null,
+      "category": "Competitions",
+      "family_friendly": false,
+      "free": true,
+      "adults_only": false,
+      "where": "Mountain House Base Area, Keystone",
+      "permalink": "https://www.instagram.com/p/DhTxeBNDXZM/",
+      "evidence": "Beginner/intermediate and judged sessions, 10am-1:30pm; free entry with an Epic Pass or lift ticket",
+      "confidence": "high"
+    },
+    {
+      "resort": "Winter Park",
+      "handle": "winterparkresort",
+      "source_type": "resort",
+      "name": "Holiday Apr\u00e8s at Sunspot",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Sunspot, Winter Park Resort",
+      "permalink": "https://www.instagram.com/reel/DhRBaV1BDW_/",
+      "evidence": "Extra holiday apr\u00e8s dates Dec 27-30, on top of the regular Thursday to Saturday sessions",
       "confidence": "high"
     },
     {
@@ -530,6 +594,22 @@
       "confidence": "high"
     },
     {
+      "resort": "Killington",
+      "handle": "killingtonmtn",
+      "source_type": "resort",
+      "name": "New Year's Eve Celebration at K-1 Lodge",
+      "start_date": "2026-12-31",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": true,
+      "free": false,
+      "adults_only": false,
+      "where": "K-1 Lodge, Killington Resort",
+      "permalink": "https://www.instagram.com/p/DhOSb8fjPOE/",
+      "evidence": "New Year's Eve party with fireworks, named in a slate of family-friendly holiday events",
+      "confidence": "high"
+    },
+    {
       "resort": "Northstar",
       "handle": "northstar_california",
       "source_type": "resort",
@@ -562,6 +642,54 @@
       "confidence": "high"
     },
     {
+      "resort": "Revelstoke",
+      "handle": "revelstokemtnresort",
+      "source_type": "resort",
+      "name": "New Year's Eve Fireworks",
+      "start_date": "2026-12-31",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Base area, Revelstoke Mountain Resort",
+      "permalink": "https://www.instagram.com/p/DhRD-kSjTaJ/",
+      "evidence": "Fireworks at the base at 7pm on New Year's Eve",
+      "confidence": "high"
+    },
+    {
+      "resort": "Revelstoke",
+      "handle": "revelstokemtnresort",
+      "source_type": "resort",
+      "name": "New Year's Eve Dinner at Rockford",
+      "start_date": "2026-12-31",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Rockford, Revelstoke Mountain Resort",
+      "permalink": "https://www.instagram.com/p/DhRD-kSjTaJ/",
+      "evidence": "Four-course New Year's Eve dinner at Rockford; tickets through the resort",
+      "confidence": "high"
+    },
+    {
+      "resort": "Revelstoke",
+      "handle": "revelstokemtnresort",
+      "source_type": "resort",
+      "name": "Midnight in the Mountains",
+      "start_date": "2026-12-31",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Revelation Lodge, Revelstoke Mountain Resort",
+      "permalink": "https://www.instagram.com/p/DhRD-kSjTaJ/",
+      "evidence": "New Year's Eve celebration up at Revelation Lodge; tickets through the resort",
+      "confidence": "high"
+    },
+    {
       "resort": "Steamboat",
       "handle": "steamboatresort",
       "source_type": "resort",
@@ -591,6 +719,22 @@
       "where": "Thunderhead Lodge",
       "permalink": "https://www.instagram.com/p/Dga1qYkjrhS/",
       "evidence": "New Year's Eve masquerade at Thunderhead Lodge, 8pm to 12:30am; the post marks it 21+",
+      "confidence": "high"
+    },
+    {
+      "resort": "Stowe",
+      "handle": "stowemt",
+      "source_type": "resort",
+      "name": "New Year's Eve Party at Spruce Peak",
+      "start_date": "2026-12-31",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Spruce Peak, Stowe",
+      "permalink": "https://www.instagram.com/p/DhQ1bNdjaGe/",
+      "evidence": "Photo booth 1-3pm, ice dance parties 4:30 and 6:30pm, fireworks and torchlight parade at 7pm",
       "confidence": "high"
     },
     {
@@ -1159,9 +1303,9 @@
     {
       "resort": "Whistler Blackcomb",
       "handle": "whistlerblackcomb",
-      "text": "7th Heaven on Blackcomb opened for the season, bringing open terrain to 4,400 acres",
-      "posted_date": "2026-12-19",
-      "permalink": "https://www.instagram.com/reel/DhJP4jiSowV/"
+      "text": "The new Showcase Quad on Blackcomb is open, replacing the T-bar; open terrain is up to 6,100 acres",
+      "posted_date": "2026-12-22",
+      "permalink": "https://www.instagram.com/p/DhROOZ3go8c/"
     },
     {
       "resort": "Aspen Snowmass",
@@ -1229,13 +1373,6 @@
     {
       "resort": "Snowbird",
       "handle": "snowbird",
-      "text": "Mineral is open for the season as of Dec 10",
-      "posted_date": "2026-12-10",
-      "permalink": "https://www.instagram.com/reel/Dgx9EL7TYfd/"
-    },
-    {
-      "resort": "Snowbird",
-      "handle": "snowbird",
       "text": "Gad 2 opened for the season Dec 15",
       "posted_date": "2026-12-15",
       "permalink": "https://www.instagram.com/reel/Dg-daAqCzCe/"
@@ -1246,6 +1383,13 @@
       "text": "The Alta/Snowbird Connection is open for the season, linking the two resorts",
       "posted_date": "2026-12-18",
       "permalink": "https://www.instagram.com/reel/DhGXspCzfGc/"
+    },
+    {
+      "resort": "Snowbird",
+      "handle": "snowbird",
+      "text": "All lifts were open as of Dec 21",
+      "posted_date": "2026-12-21",
+      "permalink": "https://www.instagram.com/reel/DhOEEIKiDni/"
     },
     {
       "resort": "Palisades Tahoe",
@@ -1262,6 +1406,13 @@
       "permalink": "https://www.instagram.com/reel/DhGkU5Wuthb/"
     },
     {
+      "resort": "Palisades Tahoe",
+      "handle": "palisadestahoe",
+      "text": "Headwall is scheduled to open for the season Dec 24; high winds may delay or close lifts",
+      "posted_date": "2026-12-24",
+      "permalink": "https://www.instagram.com/reel/DhT_b-ZhOVh/"
+    },
+    {
       "resort": "Big Bear Mountain Resort",
       "handle": "bigbearmountainresort",
       "text": "Night sessions run 3-8:30pm at Snow Valley and Snow Summit through the holidays, except Christmas Eve",
@@ -1271,23 +1422,23 @@
     {
       "resort": "Big Bear Mountain Resort",
       "handle": "bigbearmountainresort",
-      "text": "Chair 4 opened at Bear Mountain; across all three resorts, 16 lifts and 29 trails are open",
-      "posted_date": "2026-12-17",
-      "permalink": "https://www.instagram.com/p/DhD7I37yIOV/"
-    },
-    {
-      "resort": "Big Bear Mountain Resort",
-      "handle": "bigbearmountainresort",
       "text": "Snow Summit opened Chair 7 to Upper Log Chute and 7 Down; Bear Mountain opened Showtime and The Scene",
       "posted_date": "2026-12-18",
       "permalink": "https://www.instagram.com/p/DhGYOt4GFd6/"
     },
     {
+      "resort": "Big Bear Mountain Resort",
+      "handle": "bigbearmountainresort",
+      "text": "Accelerator is now open at Bear Mountain",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTK_K1GCU-/"
+    },
+    {
       "resort": "Deer Valley",
       "handle": "deervalleyresort",
       "text": "Single-day tickets and Ikon reservations are sold out Dec 28-Jan 1; lifts open at 8am Dec 27-Jan 2",
-      "posted_date": "2026-12-16",
-      "permalink": "https://www.instagram.com/reel/DhBn4JKP-p5/"
+      "posted_date": "2026-12-22",
+      "permalink": "https://www.instagram.com/reel/DhO7xE0McKo/"
     },
     {
       "resort": "Deer Valley",
@@ -1327,23 +1478,23 @@
     {
       "resort": "Copper Mountain",
       "handle": "coppermtn",
-      "text": "Sierra Lift was set to open Dec 13 at noon, adding access to Timber Ridge",
-      "posted_date": "2026-12-13",
-      "permalink": "https://www.instagram.com/p/Dg5UbwGB6im/"
-    },
-    {
-      "resort": "Copper Mountain",
-      "handle": "coppermtn",
-      "text": "Rendezvous lift, Central Flats park and Sno Deal were set to open Dec 18",
-      "posted_date": "2026-12-17",
-      "permalink": "https://www.instagram.com/p/DhELDbTDIol/"
-    },
-    {
-      "resort": "Copper Mountain",
-      "handle": "coppermtn",
       "text": "Storm King T-bar is expected to open Dec 19, reaching Hallelujah Ridge",
       "posted_date": "2026-12-18",
       "permalink": "https://www.instagram.com/p/DhGwUUnzr_U/"
+    },
+    {
+      "resort": "Copper Mountain",
+      "handle": "coppermtn",
+      "text": "Lumberjack Lift was expected to open Dec 23, making nearly all beginner terrain accessible",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhRLpVCMBEH/"
+    },
+    {
+      "resort": "Copper Mountain",
+      "handle": "coppermtn",
+      "text": "Alpine Lift is expected to open Dec 24 and Resolution Lift Dec 25, adding advanced terrain",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhT0kw2DGW4/"
     },
     {
       "resort": "Winter Park",
@@ -1383,23 +1534,9 @@
     {
       "resort": "Keystone",
       "handle": "keystoneresort",
-      "text": "Anticipation and Spillway on the back of North Peak open Dec 19, served by the Wayback lift",
-      "posted_date": "2026-12-18",
-      "permalink": "https://www.instagram.com/p/DhG38xfjQEr/"
-    },
-    {
-      "resort": "Brighton",
-      "handle": "brightonresort",
-      "text": "All five night-riding lifts are now open for the season",
-      "posted_date": "2026-12-19",
-      "permalink": "https://www.instagram.com/p/DhHKmkwoxIc/"
-    },
-    {
-      "resort": "Brighton",
-      "handle": "brightonresort",
-      "text": "Snow Blossom Bistro (Thu-Sun), a Mexican menu at Milly Chalet and Doyle's Dawgs are now open",
-      "posted_date": "2026-12-19",
-      "permalink": "https://www.instagram.com/p/DhItLyxGce0/"
+      "text": "The Outback opened Dec 22, then was set to close from Dec 23 until temperatures rise",
+      "posted_date": "2026-12-22",
+      "permalink": "https://www.instagram.com/p/DhRLzC3HHgj/"
     },
     {
       "resort": "Brighton",
@@ -1409,25 +1546,39 @@
       "permalink": "https://www.instagram.com/p/DhL-skZoWcM/"
     },
     {
-      "resort": "Killington",
-      "handle": "killingtonmtn",
-      "text": "The new Snowdon Quad, a $7.2 million fixed-grip lift, opened Nov 27, replacing the Snowdon Triple",
-      "posted_date": "2026-11-27",
-      "permalink": "https://www.instagram.com/reel/DgQEMfKtk97/"
+      "resort": "Brighton",
+      "handle": "brightonresort",
+      "text": "Snow Blossom Bistro is open daily this week, 11am-7pm, closing at 4pm Dec 24 and 25",
+      "posted_date": "2026-12-22",
+      "permalink": "https://www.instagram.com/reel/DhQZYv_oycf/"
+    },
+    {
+      "resort": "Brighton",
+      "handle": "brightonresort",
+      "text": "Christmas Day hours are 9am-4pm, and no parking reservations are needed that day",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/reel/DhTzSyOIUCX/"
     },
     {
       "resort": "Killington",
       "handle": "killingtonmtn",
-      "text": "The Superstar Six opened to the public for the season Dec 5",
-      "posted_date": "2026-12-05",
-      "permalink": "https://www.instagram.com/p/DgkxqziDPvl/"
+      "text": "Killington Grand hotel guests get a free shuttle to and from the Rutland Amtrak station",
+      "posted_date": "2026-12-21",
+      "permalink": "https://www.instagram.com/reel/DhNuU7Thh06/"
     },
     {
       "resort": "Killington",
       "handle": "killingtonmtn",
-      "text": "Snowshed Express opens Dec 19, adding Upper Bunny Buster, Upper Skyelark and Lower Bittersweet",
-      "posted_date": "2026-12-18",
-      "permalink": "https://www.instagram.com/reel/DhGraeuR-p1/"
+      "text": "Skyeship Gondola Stage II opened for the season Dec 23, along with Upper Great Eastern and more trails",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTmoS3kajh/"
+    },
+    {
+      "resort": "Killington",
+      "handle": "killingtonmtn",
+      "text": "Jerk Jamaican Mountain Grill is scheduled to open for the season Dec 26",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTmoS3kajh/"
     },
     {
       "resort": "Park City",
@@ -1495,13 +1646,6 @@
     {
       "resort": "Beaver Creek",
       "handle": "beavercreek",
-      "text": "Beaver Creek Landing opens Dec 14 with the Riverfront Express Gondola and two more lifts",
-      "posted_date": "2026-12-14",
-      "permalink": "https://www.instagram.com/reel/Dg6HeCoh7Ng/"
-    },
-    {
-      "resort": "Beaver Creek",
-      "handle": "beavercreek",
       "text": "Operating hours begin at 8:30am from Dec 19",
       "posted_date": "2026-12-18",
       "permalink": "https://www.instagram.com/p/DhGpDAkH5pJ/"
@@ -1509,16 +1653,16 @@
     {
       "resort": "Beaver Creek",
       "handle": "beavercreek",
-      "text": "Beano's, Zach's and Allie's Cabins are all open for dinner, reached by sleigh ride",
-      "posted_date": "2026-12-19",
-      "permalink": "https://www.instagram.com/p/DhI0I41ny6I/"
+      "text": "Rose Bowl Express (#4) opened for the season with C-Prime and Stone Creek Meadows",
+      "posted_date": "2026-12-21",
+      "permalink": "https://www.instagram.com/p/DhOfYIZn-Td/"
     },
     {
-      "resort": "Steamboat",
-      "handle": "steamboatresort",
-      "text": "Christie Peak Express opens Dec 15, adding eight runs including Stampede, Vogue and Sitz",
-      "posted_date": "2026-12-15",
-      "permalink": "https://www.instagram.com/p/Dg8wNtZABx9/"
+      "resort": "Beaver Creek",
+      "handle": "beavercreek",
+      "text": "The new self-guided Centennial Circuit tells the mountain's history on green and blue routes",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTsRwgH5ph/"
     },
     {
       "resort": "Steamboat",
@@ -1535,6 +1679,13 @@
       "permalink": "https://www.instagram.com/p/DhEUaaPFoU7/"
     },
     {
+      "resort": "Steamboat",
+      "handle": "steamboatresort",
+      "text": "Burgess Creek and Four Points lifts open Dec 25, taking open terrain past 1,000 acres",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTmrpNDUE1/"
+    },
+    {
       "resort": "Arapahoe Basin",
       "handle": "arapahoe_basin",
       "text": "Molly Hogan opened Nov 25, adding beginner terrain, and Ski & Ride School is back",
@@ -1547,6 +1698,13 @@
       "text": "Il Rifugio, the summit lunch spot with table service, is open Wed-Sun from 11am",
       "posted_date": "2026-12-19",
       "permalink": "https://www.instagram.com/p/DhHA8u5mCKX/"
+    },
+    {
+      "resort": "Arapahoe Basin",
+      "handle": "arapahoe_basin",
+      "text": "The Pali lift is spinning for the season, serving West Wall and Grizzly Road",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTA13RiNbi/"
     },
     {
       "resort": "Lake Louise",
@@ -1565,9 +1723,9 @@
     {
       "resort": "Lake Louise",
       "handle": "skilouise",
-      "text": "Pass and PlusCard holders can print passes at the Calgary, Banff and Canmore hubs to skip the line",
-      "posted_date": "2026-12-20",
-      "permalink": "https://www.instagram.com/reel/DhMBuFhSfTo/"
+      "text": "Holiday traffic peaks 9-11am and 4-5pm; free shuttles run from Banff and Lake Louise Village",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/reel/DhTmv7nSgJV/"
     },
     {
       "resort": "Solitude",
@@ -1579,37 +1737,37 @@
     {
       "resort": "Solitude",
       "handle": "solitudemountain",
-      "text": "Summit opened for the season Dec 17 at 11am",
-      "posted_date": "2026-12-16",
-      "permalink": "https://www.instagram.com/reel/DhBegBxynNk/"
-    },
-    {
-      "resort": "Solitude",
-      "handle": "solitudemountain",
       "text": "Apex, Moonbeam and Link start running at 8am daily",
       "posted_date": "2026-12-20",
       "permalink": "https://www.instagram.com/reel/DhLx_GeJ3R1/"
     },
     {
-      "resort": "Mt. Bachelor",
-      "handle": "mtbachelor",
-      "text": "Daily operations began Mon Dec 14 after Opening Weekend",
-      "posted_date": "2026-12-13",
-      "permalink": "https://www.instagram.com/reel/Dg55z2PSjzW/"
+      "resort": "Solitude",
+      "handle": "solitudemountain",
+      "text": "Crews aim to open Main Street Park by Christmas, with 2 jumps and around 15 rails and jibs",
+      "posted_date": "2026-12-22",
+      "permalink": "https://www.instagram.com/reel/DhRHCyaJdmq/"
     },
     {
       "resort": "Mt. Bachelor",
       "handle": "mtbachelor",
-      "text": "Sunrise Lift and Sunrise Lodge reopened for the season",
-      "posted_date": "2026-12-17",
-      "permalink": "https://www.instagram.com/reel/DhEDa0fzJgG/"
+      "text": "Outback and Cloudchaser opened for the season Dec 21",
+      "posted_date": "2026-12-21",
+      "permalink": "https://www.instagram.com/reel/DhOi_kcAxcy/"
     },
     {
       "resort": "Mt. Bachelor",
       "handle": "mtbachelor",
-      "text": "Pinnacles coffee bar in West Village Lodge is open 8am to 3pm daily",
-      "posted_date": "2026-12-20",
-      "permalink": "https://www.instagram.com/reel/DhLsQm-BLNQ/"
+      "text": "Snow tubing and Pine Marten Lodge food and drink were set to open Dec 21",
+      "posted_date": "2026-12-21",
+      "permalink": "https://www.instagram.com/p/DhOGUHuGFjq/"
+    },
+    {
+      "resort": "Mt. Bachelor",
+      "handle": "mtbachelor",
+      "text": "Northwest is targeted to open Jan 10, pending a gearbox replacement, a load test and more snow",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTT_zYha-Z/"
     },
     {
       "resort": "Revelstoke",
@@ -1628,13 +1786,6 @@
     {
       "resort": "Heavenly",
       "handle": "skiheavenly",
-      "text": "Stagecoach opened, bringing skiing and riding to the Nevada side",
-      "posted_date": "2026-11-25",
-      "permalink": "https://www.instagram.com/p/DgLYu0CF--R/"
-    },
-    {
-      "resort": "Heavenly",
-      "handle": "skiheavenly",
       "text": "Sky Express opens Fri Dec 4, adding more terrain on the California side",
       "posted_date": "2026-12-02",
       "permalink": "https://www.instagram.com/reel/Dgdc5tuyCFQ/"
@@ -1645,6 +1796,13 @@
       "text": "Dipper, Comet, Tamarack and Big Easy open Dec 9, linking the California and Nevada sides",
       "posted_date": "2026-12-08",
       "permalink": "https://www.instagram.com/reel/DgtRHMGh7Mx/"
+    },
+    {
+      "resort": "Heavenly",
+      "handle": "skiheavenly",
+      "text": "Mott and Killebrew expert terrain is open; North Bowl and Boulder Chair are next",
+      "posted_date": "2026-12-24",
+      "permalink": "https://www.instagram.com/p/DhT3cMWGQVF/"
     },
     {
       "resort": "Stowe",
@@ -1670,13 +1828,6 @@
     {
       "resort": "Mont Tremblant",
       "handle": "monttremblant",
-      "text": "The North Side base opened with Duncan Express, its parking lot and La Fourchette du Diable lodge",
-      "posted_date": "2026-12-11",
-      "permalink": "https://www.instagram.com/p/Dg0B6BcJf9d/"
-    },
-    {
-      "resort": "Mont Tremblant",
-      "handle": "monttremblant",
       "text": "The Progression Terrain Park on Roger McCarthy opens Dec 19",
       "posted_date": "2026-12-17",
       "permalink": "https://www.instagram.com/p/DhEJ8-THu_-/"
@@ -1687,6 +1838,13 @@
       "text": "Skiing reaches the South Base and village from Dec 19, via Bi\u00e8re-en-Bas, Roy Scott and Johannsen",
       "posted_date": "2026-12-18",
       "permalink": "https://www.instagram.com/p/DhGu8IojjjN/"
+    },
+    {
+      "resort": "Mont Tremblant",
+      "handle": "monttremblant",
+      "text": "24 trails and 10 lifts were open on two sides as of Dec 22, with Taschereau newly added",
+      "posted_date": "2026-12-22",
+      "permalink": "https://www.instagram.com/p/DhREGJlpbLz/"
     },
     {
       "resort": "Northstar",
