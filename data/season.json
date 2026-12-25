@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "source": "season calendar",
  "season": [
   {
@@ -53,10 +53,10 @@
   },
   {
    "resort": "Attitash",
-   "opening_date": "2026-12-20",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Banff Sunshine",
@@ -193,10 +193,10 @@
   },
   {
    "resort": "Crotched Mountain",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Crystal Mountain",
@@ -221,10 +221,10 @@
   },
   {
    "resort": "Devil's Head Resort",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Eldora",
@@ -249,10 +249,10 @@
   },
   {
    "resort": "Granite Peak",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Grouse Mountain",
@@ -451,6 +451,13 @@
    "as_of": "2026-12-16"
   },
   {
+   "resort": "Nordic Mountain",
+   "opening_date": "2026-12-24",
+   "opened": true,
+   "closing_date": null,
+   "as_of": "2026-12-25"
+  },
+  {
    "resort": "Northstar",
    "opening_date": "2026-11-20",
    "opened": true,
@@ -466,10 +473,10 @@
   },
   {
    "resort": "Okemo",
-   "opening_date": "2026-11-25",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Palisades Tahoe",
@@ -598,6 +605,13 @@
    "as_of": "2026-12-18"
   },
   {
+   "resort": "Snowy Range Ski Area",
+   "opening_date": "2026-12-04",
+   "opened": true,
+   "closing_date": null,
+   "as_of": "2026-12-25"
+  },
+  {
    "resort": "Solitude",
    "opening_date": "2026-11-19",
    "opened": true,
@@ -634,10 +648,10 @@
   },
   {
    "resort": "Sugar Bowl Resort",
-   "opening_date": "2026-11-27",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-29"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Sugar Mountain Resort",
@@ -690,10 +704,10 @@
   },
   {
    "resort": "Taos Ski Valley",
-   "opening_date": "2026-11-26",
-   "opened": false,
+   "opening_date": "2026-12-24",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-25"
   },
   {
    "resort": "Telluride",
