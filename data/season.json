@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "source": "season calendar",
  "season": [
   {
@@ -73,6 +73,13 @@
    "as_of": "2026-12-21"
   },
   {
+   "resort": "Beech Mountain Resort",
+   "opening_date": "2026-12-28",
+   "opened": true,
+   "closing_date": "2027-03-20",
+   "as_of": "2026-12-29"
+  },
+  {
    "resort": "Big Bear Mountain Resort",
    "opening_date": "2026-11-25",
    "opened": true,
@@ -95,10 +102,10 @@
   },
   {
    "resort": "Blue Mountain PA",
-   "opening_date": "2026-12-28",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Bolton Valley Resort",
@@ -112,7 +119,7 @@
    "opening_date": "2026-12-26",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-21"
+   "as_of": "2026-11-01"
   },
   {
    "resort": "Boyne Mountain",
@@ -158,10 +165,10 @@
   },
   {
    "resort": "Caberfae Peaks",
-   "opening_date": "2026-12-26",
-   "opened": false,
+   "opening_date": "2026-12-28",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Camelback",
@@ -179,10 +186,10 @@
   },
   {
    "resort": "Cranmore Mountain Resort",
-   "opening_date": "2026-12-04",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Crested Butte",
@@ -256,10 +263,10 @@
   },
   {
    "resort": "Grouse Mountain",
-   "opening_date": "2026-12-18",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Heavenly",
@@ -284,17 +291,17 @@
   },
   {
    "resort": "Hunter Mountain",
-   "opening_date": "2026-11-25",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Jack Frost",
-   "opening_date": "2026-12-26",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Jackson Hole",
@@ -368,10 +375,10 @@
   },
   {
    "resort": "Little Switzerland",
-   "opening_date": "2026-12-11",
-   "opened": false,
+   "opening_date": "2026-12-28",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Loon Mountain",
@@ -389,10 +396,10 @@
   },
   {
    "resort": "Mad River Mountain",
-   "opening_date": "2026-12-26",
+   "opening_date": "2027-01-02",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Mammoth Mountain",
@@ -403,24 +410,24 @@
   },
   {
    "resort": "Mount Pleasant of Edinboro",
-   "opening_date": "2026-12-26",
+   "opening_date": "2026-12-31",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Mount Snow",
-   "opening_date": "2026-11-25",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Mount Sunapee",
-   "opening_date": "2026-12-03",
-   "opened": false,
+   "opening_date": "2026-12-26",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Mt. Bachelor",
@@ -508,10 +515,10 @@
   },
   {
    "resort": "Red Mountain",
-   "opening_date": "2026-12-12",
-   "opened": false,
+   "opening_date": "2026-12-14",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Revelstoke",
@@ -536,17 +543,17 @@
   },
   {
    "resort": "Seven Springs",
-   "opening_date": "2026-12-25",
-   "opened": false,
+   "opening_date": "2026-12-26",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Sierra-at-Tahoe",
-   "opening_date": "2026-12-26",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "SilverStar Mountain Resort",
@@ -697,10 +704,10 @@
   },
   {
    "resort": "Tamarack Resort",
-   "opening_date": "2026-12-12",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Taos Ski Valley",
@@ -725,10 +732,10 @@
   },
   {
    "resort": "The Summit at Snoqualmie",
-   "opening_date": "2026-12-26",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-29"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Tremblant",
@@ -767,10 +774,10 @@
   },
   {
    "resort": "Wild Mountain",
-   "opening_date": "2026-11-20",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": null,
-   "as_of": "2026-11-11"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Wildcat",
@@ -781,10 +788,10 @@
   },
   {
    "resort": "Wilmot Mountain",
-   "opening_date": "2026-12-12",
-   "opened": false,
+   "opening_date": "2026-12-29",
+   "opened": true,
    "closing_date": "2027-03-07",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-29"
   },
   {
    "resort": "Winter Park",
