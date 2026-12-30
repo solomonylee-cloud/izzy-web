@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "source": "season calendar",
  "season": [
   {
@@ -11,10 +11,10 @@
   },
   {
    "resort": "Alpine Valley",
-   "opening_date": "2026-12-30",
+   "opening_date": "2027-01-02",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-30"
   },
   {
    "resort": "Alta",
@@ -564,10 +564,10 @@
   },
   {
    "resort": "Ski Butternut",
-   "opening_date": "2026-12-26",
+   "opening_date": "2027-01-01",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-30"
   },
   {
    "resort": "Snow Creek",
@@ -746,10 +746,10 @@
   },
   {
    "resort": "Tussey Mountain Ski Area",
-   "opening_date": "2026-12-12",
+   "opening_date": "2027-01-02",
    "opened": false,
    "closing_date": null,
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-30"
   },
   {
    "resort": "Vail",
