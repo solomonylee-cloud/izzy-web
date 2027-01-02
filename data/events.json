@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "events": [
     {
       "resort": "Vail",
@@ -44,9 +44,9 @@
       "family_friendly": true,
       "free": false,
       "adults_only": false,
-      "where": "Tremblant",
-      "permalink": "https://www.instagram.com/reel/Dgs6YJXgmfo/",
-      "evidence": "Candlelit piano by Philippe Le Bon: holiday classics, Queen and Elton John; not Dec 24 or 31",
+      "where": "Chalet des Congr\u00e8s, Tremblant",
+      "permalink": "https://www.instagram.com/p/Dhk7JZjG87i/",
+      "evidence": "Candlelit piano performance running until Jan 2; the post invites family and friends",
       "confidence": "high"
     },
     {
@@ -82,22 +82,6 @@
       "confidence": "high"
     },
     {
-      "resort": "Solitude",
-      "handle": "solitudemountain",
-      "source_type": "resort",
-      "name": "12 Days of Holiday Cheer",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-31",
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Solitude Mountain Resort",
-      "permalink": "https://www.instagram.com/reel/DhLx_GeJ3R1/",
-      "evidence": "Holiday program of 12 days starting Dec 20; end date read as Dec 31 from the 12-day name",
-      "confidence": "medium"
-    },
-    {
       "resort": "Jackson Hole",
       "handle": "jacksonhole",
       "source_type": "resort",
@@ -112,38 +96,6 @@
       "permalink": "https://www.instagram.com/reel/Dgp-_aXzRoo/",
       "evidence": "Holiday festival runs Dec 21 to Jan 3; the post points to a full lineup",
       "confidence": "medium"
-    },
-    {
-      "resort": "Steamboat",
-      "handle": "steamboatresort",
-      "source_type": "resort",
-      "name": "Western Barbecue holiday dinners",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-30",
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Top of the gondola, Steamboat Resort",
-      "permalink": "https://www.instagram.com/reel/DhJmu0WAmMn/",
-      "evidence": "Gondola-top barbecue dinner with live music and line dancing; holiday dinners Dec 24-30",
-      "confidence": "high"
-    },
-    {
-      "resort": "Banff Sunshine",
-      "handle": "sunshinevillage",
-      "source_type": "resort",
-      "name": "Boxing Week sale",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-31",
-      "category": "Specials",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "On-mountain retail shops, Sunshine Village",
-      "permalink": "https://www.instagram.com/p/DhayiuolheC/",
-      "evidence": "On-mountain shops: up to 40% off goggles and up to 60% off outerwear, Dec 26-31",
-      "confidence": "high"
     },
     {
       "resort": "Revelstoke",
@@ -162,467 +114,19 @@
       "confidence": "high"
     },
     {
-      "resort": "Killington",
-      "handle": "killingtonmtn",
-      "source_type": "resort",
-      "name": "Holiday week events and live music",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-31",
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "Killington Resort",
-      "permalink": "https://www.instagram.com/reel/DhVqjp3TNgU/",
-      "evidence": "Kids' Corner, tubing night, ice cream social, live music and a NYE DJ set across Dec 27-31",
-      "confidence": "high"
-    },
-    {
-      "resort": "Winter Park",
-      "handle": "winterparkresort",
-      "source_type": "resort",
-      "name": "Holiday Apr\u00e8s at Sunspot",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-30",
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Sunspot, Winter Park Resort",
-      "permalink": "https://www.instagram.com/reel/DhRBaV1BDW_/",
-      "evidence": "Extra holiday apr\u00e8s dates Dec 27-30, on top of the regular Thursday to Saturday sessions",
-      "confidence": "high"
-    },
-    {
-      "resort": "Aspen Snowmass",
-      "handle": "aspensnowmass",
-      "source_type": "resort",
-      "name": "Audi Ajax Cup",
-      "start_date": "2026-12-30",
-      "end_date": null,
-      "category": "Competitions",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Aspen Snowmass",
-      "permalink": "https://www.instagram.com/p/DheDtDrjz37/",
-      "evidence": "17th annual race: 16 teams, each with a ski pro or legend, raising support for AVSC; tickets on sale",
-      "confidence": "high"
-    },
-    {
-      "resort": "Deer Valley",
-      "handle": "deervalleyresort",
-      "source_type": "resort",
-      "name": "Torchlight Parade and Fireworks",
-      "start_date": "2026-12-30",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "Snow Park Lodge, Deer Valley Resort",
-      "permalink": "https://www.instagram.com/p/Dhdcx9UIPV3/",
-      "evidence": "Instructors ski a torchlight parade down Big Stick, with fireworks, 5:30-7:30pm; cocoa and cookies",
-      "confidence": "high"
-    },
-    {
-      "resort": "Jackson Hole",
-      "handle": "jacksonhole",
-      "source_type": "resort",
-      "name": "Meet the Avy Dogs",
-      "start_date": "2026-12-30",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Teton Village",
-      "permalink": "https://www.instagram.com/p/DecdQwDjwlD/",
-      "evidence": "Avy Dogs meet-up on Dec 30, one of 14 holiday-season events in Teton Village",
-      "confidence": "medium"
-    },
-    {
-      "resort": "Alta",
-      "handle": "altaskiarea",
-      "source_type": "resort",
-      "name": "New Year's Eve Torchlight Parade and Fireworks",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Alta",
-      "permalink": "https://www.instagram.com/p/DheUtoEkR9Q/",
-      "evidence": "Annual New Year's Eve torchlight parade and fireworks, conditions permitting",
-      "confidence": "high"
-    },
-    {
       "resort": "Arapahoe Basin",
       "handle": "arapahoe_basin",
       "source_type": "resort",
-      "name": "New Year's Eve Moonlight Dinner",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Black Mountain Lodge, Arapahoe Basin",
-      "permalink": "https://www.instagram.com/p/DhapcYjlCOT/",
-      "evidence": "Food, live music and a 10pm East Coast New Year; check-in 6pm, reach it by lift, skin or snowshoe",
-      "confidence": "high"
-    },
-    {
-      "resort": "Banff Sunshine",
-      "handle": "sunshinevillage",
-      "source_type": "resort",
-      "name": "New Year's Eve Torchlight Show",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Sunshine Village, Banff Sunshine",
-      "permalink": "https://www.instagram.com/reel/DhiS4C5Sv08/",
-      "evidence": "Torch bearers light up the slopes at 7pm on Dec 31, a yearly Sunshine Mountain Lodge tradition",
-      "confidence": "high"
-    },
-    {
-      "resort": "Big Bear Mountain Resort",
-      "handle": "bigbearmountainresort",
-      "source_type": "resort",
-      "name": "New Year's Eve Party and Torchlight Parade",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
+      "name": "Kids Ski Free Week",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-10",
+      "category": "Specials",
+      "family_friendly": true,
       "free": true,
       "adults_only": false,
-      "where": "Snow Summit",
-      "permalink": "https://www.instagram.com/p/DgvjVNGmA_d/",
-      "evidence": "62nd annual NYE party and torchlight parade from about 6pm, with live music; free parade viewing",
-      "confidence": "high"
-    },
-    {
-      "resort": "Big Sky",
-      "handle": "bigskyresort",
-      "source_type": "resort",
-      "name": "Paige and The People's Band on New Year's Eve",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Music",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Big Sky Resort",
-      "permalink": "https://www.instagram.com/p/DhgTvQwEvKa/",
-      "evidence": "Local band plays the resort on New Year's Eve; the post also mentions fireworks",
-      "confidence": "medium"
-    },
-    {
-      "resort": "Breckenridge",
-      "handle": "breckenridgemtn",
-      "source_type": "resort",
-      "name": "Ski & Ride School Torch Light Parade and Fireworks",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Breckenridge",
-      "permalink": "https://www.instagram.com/reel/DgqizLrR44i/",
-      "evidence": "Ski & Ride School torch light parade and fireworks on Dec 31",
-      "confidence": "high"
-    },
-    {
-      "resort": "Copper Mountain",
-      "handle": "coppermtn",
-      "source_type": "resort",
-      "name": "New Year's Eve with landryrox",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Center Village, Copper Mountain",
-      "permalink": "https://www.instagram.com/p/DhihR2FjgRf/",
-      "evidence": "landryrox plays all evening in Center Village on Dec 31, plus a torchlight parade and fireworks",
-      "confidence": "high"
-    },
-    {
-      "resort": "Keystone",
-      "handle": "keystoneresort",
-      "source_type": "resort",
-      "name": "New Year's Eve Fireworks and Torchlight Parade",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "River Run Gondola Plaza, Keystone",
-      "permalink": "https://www.instagram.com/reel/DhbdBhOPq8t/",
-      "evidence": "Night skiing 4-7pm, then fireworks and a torchlight parade at 7pm; the post invites the whole family",
-      "confidence": "high"
-    },
-    {
-      "resort": "Keystone",
-      "handle": "keystoneresort",
-      "source_type": "resort",
-      "name": "Midnight in the Garden New Year's Eve party",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Warren Station, Keystone",
-      "permalink": "https://www.instagram.com/reel/DhbdBhOPq8t/",
-      "evidence": "Ticketed garden-themed party from 7:30pm with DJ Drake and 80s cover band The Goonies",
-      "confidence": "high"
-    },
-    {
-      "resort": "Killington",
-      "handle": "killingtonmtn",
-      "source_type": "resort",
-      "name": "New Year's Eve Celebration at K-1 Lodge",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "K-1 Lodge, Killington Resort",
-      "permalink": "https://www.instagram.com/p/DhOSb8fjPOE/",
-      "evidence": "New Year's Eve party with fireworks, named in a slate of family-friendly holiday events",
-      "confidence": "high"
-    },
-    {
-      "resort": "Mont Tremblant",
-      "handle": "monttremblant",
-      "source_type": "resort",
-      "name": "New Year's Eve at Tremblant",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Tremblant",
-      "permalink": "https://www.instagram.com/p/DhfquVTpcBi/",
-      "evidence": "Outdoor music and dance floor, a drone show and a torchlight descent on Dec 31",
-      "confidence": "high"
-    },
-    {
-      "resort": "Palisades Tahoe",
-      "handle": "palisadestahoe",
-      "source_type": "resort",
-      "name": "New Year's Eve at OVEC and The Dubliner",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Olympic Valley Events Center and The Dubliner, Olympic Valley",
-      "permalink": "https://www.instagram.com/p/DhjGKytl8X6/",
-      "evidence": "Still on for people already in Olympic Valley; the resort's own NYE events are canceled by the storm",
-      "confidence": "medium"
-    },
-    {
-      "resort": "Park City",
-      "handle": "pcski",
-      "source_type": "resort",
-      "name": "New Year's Eve at Canyons Village",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Canyons Village, Park City Mountain",
-      "permalink": "https://www.instagram.com/p/DhBUGNpHxUX/",
-      "evidence": "New Year's Eve celebration at Canyons Village, Dec 31, 2-7:30pm",
-      "confidence": "high"
-    },
-    {
-      "resort": "Revelstoke",
-      "handle": "revelstokemtnresort",
-      "source_type": "resort",
-      "name": "New Year's Eve Fireworks",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Base area, Revelstoke Mountain Resort",
-      "permalink": "https://www.instagram.com/p/DhRD-kSjTaJ/",
-      "evidence": "Fireworks at the base at 7pm on New Year's Eve",
-      "confidence": "high"
-    },
-    {
-      "resort": "Revelstoke",
-      "handle": "revelstokemtnresort",
-      "source_type": "resort",
-      "name": "New Year's Eve Dinner at Rockford",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Rockford, Revelstoke Mountain Resort",
-      "permalink": "https://www.instagram.com/p/DhRD-kSjTaJ/",
-      "evidence": "Four-course New Year's Eve dinner at Rockford; tickets through the resort",
-      "confidence": "high"
-    },
-    {
-      "resort": "Revelstoke",
-      "handle": "revelstokemtnresort",
-      "source_type": "resort",
-      "name": "Midnight in the Mountains",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Revelation Lodge, Revelstoke Mountain Resort",
-      "permalink": "https://www.instagram.com/p/DhRD-kSjTaJ/",
-      "evidence": "New Year's Eve celebration up at Revelation Lodge; tickets through the resort",
-      "confidence": "high"
-    },
-    {
-      "resort": "Solitude",
-      "handle": "solitudemountain",
-      "source_type": "resort",
-      "name": "New Year's Eve at Solitude Village",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Village Center, Last Chance Lodge and The Thirsty Squirrel, Solitude",
-      "permalink": "https://www.instagram.com/p/DhjK4Xxl4rY/",
-      "evidence": "Alphorn concert 3pm, avalanche dog demo 4:40pm, magic show 5pm, lasagna dinner 5:30pm, karaoke from 4pm",
-      "confidence": "high"
-    },
-    {
-      "resort": "Solitude",
-      "handle": "solitudemountain",
-      "source_type": "resort",
-      "name": "Soli Parks Steel Showdown Rail Jam",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Competitions",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Outside Last Chance Lodge, Solitude",
-      "permalink": "https://www.instagram.com/reel/DhiwGulpIbD/",
-      "evidence": "New Year's Eve rail jam, 4-5pm; in-person registration starts at 3pm",
-      "confidence": "high"
-    },
-    {
-      "resort": "Solitude",
-      "handle": "solitudemountain",
-      "source_type": "resort",
-      "name": "New Year's Eve Torchlight Parade and Fireworks Show",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Solitude Mountain Resort",
-      "permalink": "https://www.instagram.com/p/DhjK4Xxl4rY/",
-      "evidence": "Torchlight parade and fireworks show on New Year's Eve, 6:30-7:30pm",
-      "confidence": "high"
-    },
-    {
-      "resort": "Steamboat",
-      "handle": "steamboatresort",
-      "source_type": "resort",
-      "name": "New Year's Eve Snow Cat Parade and Fireworks",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Base Area, Steamboat Resort",
-      "permalink": "https://www.instagram.com/p/Dga1qYkjrhS/",
-      "evidence": "Snow cat parade and fireworks at the base, Dec 31, 5:30-6pm",
-      "confidence": "high"
-    },
-    {
-      "resort": "Steamboat",
-      "handle": "steamboatresort",
-      "source_type": "resort",
-      "name": "NYE Masquerade Party",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": true,
-      "where": "Thunderhead Lodge",
-      "permalink": "https://www.instagram.com/p/Dga1qYkjrhS/",
-      "evidence": "New Year's Eve masquerade at Thunderhead Lodge, 8pm to 12:30am; the post marks it 21+",
-      "confidence": "high"
-    },
-    {
-      "resort": "Stowe",
-      "handle": "stowemt",
-      "source_type": "resort",
-      "name": "New Year's Eve Party at Spruce Peak",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "Spruce Peak, Stowe",
-      "permalink": "https://www.instagram.com/p/DhQ1bNdjaGe/",
-      "evidence": "Photo booth 1-3pm, ice dance parties 4:30 and 6:30pm, fireworks and torchlight parade at 7pm",
-      "confidence": "high"
-    },
-    {
-      "resort": "Whistler Blackcomb",
-      "handle": "whistlerblackcomb",
-      "source_type": "resort",
-      "name": "Fire & Ice",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "Skier's Plaza, Whistler Village",
-      "permalink": "https://www.instagram.com/reel/Dez0NQKk6CD/",
-      "evidence": "All-ages show: skiers and riders jump a ring of fire, then fireworks; NYE kickoff, then Sunday nights",
-      "confidence": "medium"
-    },
-    {
-      "resort": "Whistler Blackcomb",
-      "handle": "whistlerblackcomb",
-      "source_type": "resort",
-      "name": "New Year's Eve in Whistler Village",
-      "start_date": "2026-12-31",
-      "end_date": null,
-      "category": "Festivals & holidays",
-      "family_friendly": true,
-      "free": false,
-      "adults_only": false,
-      "where": "Whistler Conference Centre and Skier's Plaza, Whistler Village",
-      "permalink": "https://www.instagram.com/p/DhdOCpyj091/",
-      "evidence": "Luminosity Parade 7:30pm, countdown show with live acts from 8pm, family-friendly fireworks at 9pm",
+      "where": "Arapahoe Basin",
+      "permalink": "https://www.instagram.com/p/Dhn17VUjfq0/",
+      "evidence": "Kids 12 and under ski free Jan 1-10, no purchase required; 20% off kids' lessons",
       "confidence": "high"
     },
     {
@@ -670,7 +174,7 @@
       "adults_only": false,
       "where": "Mountain Village Plaza, Big Sky Resort",
       "permalink": "https://www.instagram.com/p/DgvSGpkkrl2/",
-      "evidence": "Free twofriends show in the plaza on Saturday, Jan 2",
+      "evidence": "Free twofriends show in the plaza on Saturday, Jan 2, 7-9pm",
       "confidence": "high"
     },
     {
@@ -682,11 +186,11 @@
       "end_date": null,
       "category": "Music",
       "family_friendly": false,
-      "free": false,
-      "adults_only": false,
-      "where": "The Overlook, mid-mountain, Breckenridge",
-      "permalink": "https://www.instagram.com/reel/DfQAkBZP4eb/",
-      "evidence": "New Year mid-mountain apr\u00e8s party featuring arlobeets at the Overlook, Jan 2",
+      "free": true,
+      "adults_only": true,
+      "where": "The Overlook, Peak 9, Breckenridge",
+      "permalink": "https://www.instagram.com/reel/DhlkcvfMfaz/",
+      "evidence": "Noon-3pm, arlobeets from 1pm; free wristbands from 10am Sat, first come; 21+, must ski or ride down",
       "confidence": "high"
     },
     {
@@ -735,6 +239,38 @@
       "where": "Molly Hogan and Pallavincini lifts, Arapahoe Basin",
       "permalink": "https://www.instagram.com/p/Dgvgkj5l9ID/",
       "evidence": "Two lift takeovers open the new year on Jan 3, at Molly Hogan and Pallavincini",
+      "confidence": "high"
+    },
+    {
+      "resort": "Whistler Blackcomb",
+      "handle": "whistlerblackcomb",
+      "source_type": "resort",
+      "name": "Fire & Ice",
+      "start_date": "2027-01-03",
+      "end_date": null,
+      "category": "Festivals & holidays",
+      "family_friendly": true,
+      "free": true,
+      "adults_only": false,
+      "where": "Skier's Plaza, Whistler Village",
+      "permalink": "https://www.instagram.com/reel/Dhqf9BxucDt/",
+      "evidence": "Skiers and riders jump a ring of fire, then fireworks; every Sunday night from Jan 3, free",
+      "confidence": "high"
+    },
+    {
+      "resort": "Brighton",
+      "handle": "brightonresort",
+      "source_type": "resort",
+      "name": "Know Before You Go avalanche workshop",
+      "start_date": "2027-01-05",
+      "end_date": null,
+      "category": "Community",
+      "family_friendly": false,
+      "free": true,
+      "adults_only": false,
+      "where": "Milly Chalet, Brighton",
+      "permalink": "https://www.instagram.com/p/DhqPyNGIziA/",
+      "evidence": "Free public intro to avalanche safety and backcountry awareness, Tue Jan 5, 5-7pm",
       "confidence": "high"
     },
     {
@@ -1138,6 +674,22 @@
       "confidence": "high"
     },
     {
+      "resort": "Revelstoke",
+      "handle": "revelstokemtnresort",
+      "source_type": "resort",
+      "name": "YETI Natural Selection Tour Snow",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-14",
+      "category": "Competitions",
+      "family_friendly": false,
+      "free": false,
+      "adults_only": false,
+      "where": "Montana Bowl, Revelstoke",
+      "permalink": "https://www.instagram.com/p/DhlxAa3DURr/",
+      "evidence": "All-mountain snowboard contest Mar 8-14; the two best weather days are used; VIP viewing package offered",
+      "confidence": "high"
+    },
+    {
       "resort": "Beaver Creek",
       "handle": "beavercreek",
       "source_type": "resort",
@@ -1190,13 +742,6 @@
     {
       "resort": "Mammoth Mountain",
       "handle": "mammothmountain",
-      "text": "Eagle Lodge opens Sat Dec 5, a week ahead of schedule, with rentals, demos and food",
-      "posted_date": "2026-12-03",
-      "permalink": "https://www.instagram.com/p/DgfwRCUElu5/"
-    },
-    {
-      "resort": "Mammoth Mountain",
-      "handle": "mammothmountain",
       "text": "The storm is likely to affect operations through Sat Jan 2; carry chains and check road conditions",
       "posted_date": "2026-12-29",
       "permalink": "https://www.instagram.com/p/Dhivk-LEgLu/"
@@ -1204,23 +749,30 @@
     {
       "resort": "Mammoth Mountain",
       "handle": "mammothmountain",
-      "text": "Main Lodge, Tamarack and Snowmobile Adventures are closed Dec 30; lifts are delayed until at least 9am",
-      "posted_date": "2026-12-29",
-      "permalink": "https://www.instagram.com/reel/DhjRvaUyXP5/"
+      "text": "Canyon Express (16) is down after trees hit the lift; no return date, and a long closure is expected",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/Dhor4AbS45R/"
+    },
+    {
+      "resort": "Mammoth Mountain",
+      "handle": "mammothmountain",
+      "text": "Jan 2 plan: no lifts before 9am; Canyon and Eagle Lodges first, Main Lodge later, weather permitting",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/reel/DhrD4fRyL5Z/"
     },
     {
       "resort": "Jackson Hole",
       "handle": "jacksonhole",
-      "text": "Terrain off Casper Lift opened Dec 1",
-      "posted_date": "2026-11-30",
-      "permalink": "https://www.instagram.com/p/DgYkrJYktto/"
-    },
-    {
-      "resort": "Jackson Hole",
-      "handle": "jacksonhole",
-      "text": "The Aerial Tram is open for the season, with 82 inches of snow so far",
+      "text": "The Aerial Tram is open for the season",
       "posted_date": "2026-12-05",
       "permalink": "https://www.instagram.com/reel/DglGNbxzpfS/"
+    },
+    {
+      "resort": "Jackson Hole",
+      "handle": "jacksonhole",
+      "text": "162 inches of snow have fallen so far this season, as of Dec 31",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/p/Dhnf9nQpR_t/"
     },
     {
       "resort": "Whistler Blackcomb",
@@ -1232,16 +784,16 @@
     {
       "resort": "Whistler Blackcomb",
       "handle": "whistlerblackcomb",
-      "text": "The new Showcase Quad on Blackcomb is open, replacing the T-bar; open terrain is up to 6,100 acres",
+      "text": "The new Showcase Quad on Blackcomb is open, replacing the T-bar",
       "posted_date": "2026-12-22",
       "permalink": "https://www.instagram.com/p/DhROOZ3go8c/"
     },
     {
       "resort": "Whistler Blackcomb",
       "handle": "whistlerblackcomb",
-      "text": "The Whistler T-Bar is open, so every lift at Whistler Blackcomb is now operating",
-      "posted_date": "2026-12-29",
-      "permalink": "https://www.instagram.com/p/DhivV1bieyE/"
+      "text": "Ski-outs are open on both mountains, with 6,350 acres open and Creekside next",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/reel/Dhqf9BxucDt/"
     },
     {
       "resort": "Aspen Snowmass",
@@ -1281,9 +833,9 @@
     {
       "resort": "Vail",
       "handle": "vailmtn",
-      "text": "3,371 acres, 192 trails and 24 lifts were open as of Dec 29",
-      "posted_date": "2026-12-29",
-      "permalink": "https://www.instagram.com/reel/DhioZPkzEEr/"
+      "text": "Blue Sky Basin opens Dec 31 with Skyline Express and Pete's Express, taking terrain past 4,000 acres",
+      "posted_date": "2026-12-30",
+      "permalink": "https://www.instagram.com/reel/Dhl26TuT57j/"
     },
     {
       "resort": "Breckenridge",
@@ -1323,30 +875,30 @@
     {
       "resort": "Snowbird",
       "handle": "snowbird",
-      "text": "All lifts were open as of Dec 21",
-      "posted_date": "2026-12-21",
-      "permalink": "https://www.instagram.com/reel/DhOEEIKiDni/"
+      "text": "All lifts were open as of Dec 31",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/reel/DhoN5R6TpJO/"
     },
     {
       "resort": "Palisades Tahoe",
       "handle": "palisadestahoe",
-      "text": "Nearly the entire mountain was open Dec 27 after 17 inches of new snow",
-      "posted_date": "2026-12-28",
-      "permalink": "https://www.instagram.com/reel/DheYvmZinPz/"
+      "text": "A Blizzard Warning runs through early Sat Jan 2; the resort asks visitors to postpone travel",
+      "posted_date": "2026-12-30",
+      "permalink": "https://www.instagram.com/reel/Dhlyb1gh6ht/"
     },
     {
       "resort": "Palisades Tahoe",
       "handle": "palisadestahoe",
-      "text": "All lifts and trails at Palisades and Alpine are closed Dec 30 for the storm; a Dec 31 update is due",
-      "posted_date": "2026-12-29",
-      "permalink": "https://www.instagram.com/p/DhjGKytl8X6/"
+      "text": "Palisades stayed closed Dec 31; Alpine opened Roundhouse and Treeline Cirque to the mid-station",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/reel/Dhn5MSrhWeX/"
     },
     {
       "resort": "Palisades Tahoe",
       "handle": "palisadestahoe",
-      "text": "Resort New Year's Eve fireworks, live music, glowstick parade and balloon drop are canceled",
-      "posted_date": "2026-12-29",
-      "permalink": "https://www.instagram.com/p/DhjGKytl8X6/"
+      "text": "The Village at Palisades is open with limited lodging, dining and shops, as of Dec 31",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/reel/Dhn5MSrhWeX/"
     },
     {
       "resort": "Big Bear Mountain Resort",
@@ -1477,13 +1029,6 @@
     {
       "resort": "Brighton",
       "handle": "brightonresort",
-      "text": "Open 9am-9pm daily through Jan 3, Tuesday Dec 29 included; Dec 31 closes at 4pm with no night riding",
-      "posted_date": "2026-12-26",
-      "permalink": "https://www.instagram.com/p/DhZWmvmojFi/"
-    },
-    {
-      "resort": "Brighton",
-      "handle": "brightonresort",
       "text": "The Porcupine surface lift, a good spot for learners, now runs at night",
       "posted_date": "2026-12-26",
       "permalink": "https://www.instagram.com/p/DhZWmvmojFi/"
@@ -1494,6 +1039,13 @@
       "text": "My Oh My is open, so all of the resort's terrain parks are now running",
       "posted_date": "2026-12-26",
       "permalink": "https://www.instagram.com/reel/DhbSSbqoqNz/"
+    },
+    {
+      "resort": "Brighton",
+      "handle": "brightonresort",
+      "text": "Night riding is back from Jan 1; hours are 9am-9pm, Wednesday to Monday each week",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/DhqnutqoZuq/"
     },
     {
       "resort": "Killington",
@@ -1645,16 +1197,16 @@
     {
       "resort": "Lake Louise",
       "handle": "skilouise",
-      "text": "Holiday traffic peaks 9-11am and 4-5pm; free shuttles run from Banff and Lake Louise Village",
-      "posted_date": "2026-12-23",
-      "permalink": "https://www.instagram.com/reel/DhTmv7nSgJV/"
+      "text": "The back bowls are open, with Boomerang opening Dec 28",
+      "posted_date": "2026-12-28",
+      "permalink": "https://www.instagram.com/reel/DhgT3aTSKah/"
     },
     {
       "resort": "Lake Louise",
       "handle": "skilouise",
-      "text": "The back bowls are open, with Boomerang opening Dec 28",
-      "posted_date": "2026-12-28",
-      "permalink": "https://www.instagram.com/reel/DhgT3aTSKah/"
+      "text": "Boulevard Terrain Park is being built; an opening date is still to come",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/Dhqat-1D927/"
     },
     {
       "resort": "Solitude",
@@ -1687,16 +1239,16 @@
     {
       "resort": "Mt. Bachelor",
       "handle": "mtbachelor",
-      "text": "Snow tubing and Pine Marten Lodge food and drink were set to open Dec 21",
-      "posted_date": "2026-12-21",
-      "permalink": "https://www.instagram.com/p/DhOGUHuGFjq/"
+      "text": "Northwest is targeted to open Jan 10, pending a gearbox replacement, a load test and more snow",
+      "posted_date": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhTT_zYha-Z/"
     },
     {
       "resort": "Mt. Bachelor",
       "handle": "mtbachelor",
-      "text": "Northwest is targeted to open Jan 10, pending a gearbox replacement, a load test and more snow",
-      "posted_date": "2026-12-23",
-      "permalink": "https://www.instagram.com/p/DhTT_zYha-Z/"
+      "text": "Over 6 feet of snow fell in December; an update on opening more terrain is due the week of Jan 4",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/Dhq5abnmIke/"
     },
     {
       "resort": "Revelstoke",
@@ -1722,13 +1274,6 @@
     {
       "resort": "Heavenly",
       "handle": "skiheavenly",
-      "text": "Mott and Killebrew expert terrain is open; North Bowl and Boulder Chair are next",
-      "posted_date": "2026-12-24",
-      "permalink": "https://www.instagram.com/p/DhT3cMWGQVF/"
-    },
-    {
-      "resort": "Heavenly",
-      "handle": "skiheavenly",
       "text": "Uphill access is suspended until further notice during the storm cycle",
       "posted_date": "2026-12-29",
       "permalink": "https://www.instagram.com/p/Dhi8Zi7mPN0/"
@@ -1736,16 +1281,16 @@
     {
       "resort": "Heavenly",
       "handle": "skiheavenly",
-      "text": "Heavenly is closed Wed Dec 30 for the storm; an update on Dec 31 operations is to follow",
-      "posted_date": "2026-12-30",
-      "permalink": "https://www.instagram.com/p/DhjjbOuD-kp/"
+      "text": "Stagecoach, Powderbowl and Gunbarrel were first in line to reopen Dec 31 after the storm closure",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/p/DhmDU08pBVx/"
     },
     {
-      "resort": "Stowe",
-      "handle": "stowemt",
-      "text": "Sunny Spruce is scheduled to open for the season Dec 26",
-      "posted_date": "2026-12-26",
-      "permalink": "https://www.instagram.com/p/DhZGAc_DWCD/"
+      "resort": "Heavenly",
+      "handle": "skiheavenly",
+      "text": "The resort is running again after the storm, with more terrain reopening into the weekend",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/DhqPGpmF6Pj/"
     },
     {
       "resort": "Stowe",
@@ -1760,6 +1305,13 @@
       "text": "The Sensation Quad opened Dec 28, with Upper Main Street and Main Street Headwall off Spruce Peak",
       "posted_date": "2026-12-28",
       "permalink": "https://www.instagram.com/p/DhgZdPkl1D_/"
+    },
+    {
+      "resort": "Stowe",
+      "handle": "stowemt",
+      "text": "The Cross Country Center opened Dec 31 with 45 km of groomed trails; open daily 9am-4pm",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/p/DhmyJdfEa24/"
     },
     {
       "resort": "Mont Tremblant",
@@ -1785,23 +1337,23 @@
     {
       "resort": "Northstar",
       "handle": "northstar_california",
-      "text": "Skiing was added on Boca, Gooseneck, Stampede and Prosser after 12+ inches of storm snow",
-      "posted_date": "2026-12-27",
-      "permalink": "https://www.instagram.com/p/DhbmLLPDUKb/"
+      "text": "All terrain parks are closed while crews rebuild them after the storm, as of Dec 31",
+      "posted_date": "2026-12-31",
+      "permalink": "https://www.instagram.com/reel/DhmCMwkBYOd/"
     },
     {
       "resort": "Northstar",
       "handle": "northstar_california",
-      "text": "Village events Dec 30-31 are canceled; New Year's Eve fireworks are to be rescheduled later this season",
-      "posted_date": "2026-12-29",
-      "permalink": "https://www.instagram.com/p/Dhi5GEZE12s/"
+      "text": "Northstar reopened Dec 31 with more than 900 acres of terrain after the storm closure",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/DhonwNDk9UZ/"
     },
     {
       "resort": "Northstar",
       "handle": "northstar_california",
-      "text": "Closed for skiing and riding Wed Dec 30 because of the storm; a Dec 31 update is to follow",
-      "posted_date": "2026-12-30",
-      "permalink": "https://www.instagram.com/p/DhjjbGHDYrm/"
+      "text": "Village Preferred and Village View parking needs a reservation through Sun Jan 3",
+      "posted_date": "2027-01-01",
+      "permalink": "https://www.instagram.com/p/DhonwNDk9UZ/"
     }
   ],
   "season": [
